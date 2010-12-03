@@ -1,5 +1,5 @@
 # Instalación y Configuración
-
+[[english|instalacion_en]] | [[português|instalacion_pt]]
 # 1 - Definiciones de Prerrequisitos
 
 ## 1.1 - Servidor Linux
