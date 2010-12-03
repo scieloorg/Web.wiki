@@ -19,39 +19,34 @@
 
 ## 2.1 - Crear la estructura de carpetas de la aplicación SciELO 
 
-Ejemplo:
-```
-mkdir -f /home/scielo
-```
+Ejemplo: `mkdir -f /home/scielo`
+
 
 ## 2.2 - Instalando através de Subversion
 
 ### 2.2.1 - Haciendo el export de la última versión del repositorio
 
 Listar las versiones de SciELO en el repositorio.
-```
-svn list http://svn.reddes.bvsalud.org/scielo-metodologia/tags/
-```
+
+`svn list http://svn.reddes.bvsalud.org/scielo-metodologia/tags/`
 
 Exportar el contenido de la ultima versión.
-```
-cd /home/scielo
-svn export http://svn.reddes.bvsalud.org/scielo-metodologia/tags/v5.8/www/
-```
+
+**cd /home/scielo**
+**svn export http://svn.reddes.bvsalud.org/scielo-metodologia/tags/v5.8/www/**
 
 La estructura creada abajo la carpeta /home/scielo/www es:
-```
-/home/scielo/www/bases/
-/home/scielo/www/bases_modelo/
-/home/scielo/www/bases-work/
-/home/scielo/www/bases-work_modelo/
-/home/scielo/www/cgi-bin/
-/home/scielo/www/htdocs/
-/home/scielo/www/logs/
-/home/scielo/www/proc/
-/home/scielo/www/serial/
-/home/scielo/www/serial_modelo/ 
-```
+
+**/home/scielo/www/bases/**
+**/home/scielo/www/bases_modelo/**
+**/home/scielo/www/bases-work/**
+**/home/scielo/www/bases-work_modelo/**
+**/home/scielo/www/cgi-bin/**
+**/home/scielo/www/htdocs/**
+**/home/scielo/www/logs/**
+**/home/scielo/www/proc/**
+**/home/scielo/www/serial/**
+**/home/scielo/www/serial_modelo/**
 
 ## 2.4 - Cambiar la versión de mx.exe e wxis.exe 
 
@@ -60,17 +55,17 @@ La estructura creada abajo la carpeta /home/scielo/www es:
 Bajar el paquete CISIS en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:[[BR]]
 http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1
 
-[[BR]]
 Para comprobar la versión de mx.exe: 
-{{{
-/home/scielo/www/proc/cisis#>./mx what
-}}}
 
+**/home/scielo/www/proc/cisis#>./mx what**
+
+`
 CISIS Interface v5.2b/GC/W/L/M/32767/16/60/I - Utility MX[[BR]]
 CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W[[BR]]
 Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
+`
 
-[[BR]]
+
 '''En la carpeta /home/scielo/www/cgi-bin'''[[BR]]
 
 Bajar el aplicativo Wxis.exe en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:[[BR]]
