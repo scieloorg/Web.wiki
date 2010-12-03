@@ -17,5 +17,7 @@ El éxito en el desarrollo de la red SciELO de revistas científicas de América
 
 <h1>Manuais</h1>
 <h2>Pré-requisitos</h2>
+Manual de instalação dos pré-requisitos deste aplicativo.
 <h2>Instalação</h2>
+Manual de instalação do aplicativo.
 <h1>Team</h1>
