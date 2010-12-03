@@ -15,3 +15,9 @@ El segundo componente del Modelo SciELO es la aplicación de la Metodología Sci
 El tercer componente del Modelo es el desarrollo de alianzas entre los actores nacionales e internacionales de la comunicación científica - autores, editores, instituciones científicas y tecnológicas, agencias de apoyo, universidades, bibliotecas, centros de información científica y tecnológica etc, con el objetivo de diseminar, perfeccionar y mantener el Modelo SciELO. La operación de la red SciELO se basa fuertemente en infraestructuras nacionales, lo que contribuye para garantizar su futura sostenibilidad.
 
 El éxito en el desarrollo de la red SciELO de revistas científicas de América Latina y el Caribe en los próximos años contribuirá para que la información científica generada localmente quede rápidamente disponible, lo que contribuirá para el aumento del uso de la información científica y técnica en el proceso de toma de decisión en los diferentes niveles.
+<h2>Manuais</h2>
+<h3>Pré-requisitos</h3>
+Manual de instalação dos pré-requisitos deste aplicativo. [[prerequisitos_pt]]
+<h3>Instalação</h3>
+Manual de instalação do aplicativo. [[instalacao_pt]]
+<h2>Team</h2>
