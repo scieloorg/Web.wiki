@@ -5,18 +5,16 @@
 * PHP 5.2.X
 * Apache 2.2.X
 * Modulos del PHP
-* libpng
+** libpng
 ** zlib
 ** XSL
 ** XML
 ** MYSQL
-** Subversion 
+* Subversion 
 = 2 - Preparación del ambiente y instalación =
 == 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
 Ejemplo:
-{{{ 
-#>mkdir -f /home/scielo
-}}}
+{{{#>mkdir -f /home/scielo}}}
 
 [[BR]]
 == 2.2 - Instalando através de Subversion ==
