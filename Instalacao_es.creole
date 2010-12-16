@@ -3,21 +3,15 @@
 [[ver|prerequisitos_es]]
 = 2 - Preparación del ambiente y instalación =
 == 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
-Ejemplo
 {{{
-#>mkdir -f /home/scielo
+#>mkdir -f /var/www/scielo
 }}}
 == 2.2 - Instalando através de Subversion ==
-=== 2.2.1 - Haciendo el export de la última versión del repositorio ===
-Listar las versiones de SciELO en el repositorio.
-{{{
-#>svn list http://svn.reddes.bvsalud.org/scielo-metodologia/tags/
-}}}
-Exportar el contenido de la ultima versión.
-{{{
-#>cd /home/scielo
-#>svn export http://svn.reddes.bvsalud.org/scielo-metodologia/tags/v5.8/www/
-}}}
+=== 2.2.1 - Bajando de la última versión del repositorio ===
+# Acceder a: http://www.github.com/scieloorg/Web
+# Clicar en Download ** La última version sera bajada **
+# Descomprimir el archivo en la carpeta /var/www/scielo
+
 La estructura creada abajo la carpeta /home/scielo/www es:
 {{{
 /home/scielo/www/bases/
