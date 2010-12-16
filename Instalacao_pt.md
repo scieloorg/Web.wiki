@@ -65,17 +65,16 @@ CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W[[BR]]
 Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
 `
 
-
-'''En la carpeta /home/scielo/www/cgi-bin'''[[BR]]
+'''En la carpeta /home/scielo/www/cgi-bin'''
 
 Bajar el aplicativo Wxis.exe en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:[[BR]]
 http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 
 
-Para saber la versión de wxis.exe y también saber si Apache se configuró para ejecutar scripts CGI es por URL:
+Para saber la versión de wxis.exe y también saber si el Apache se configuró para ejecutar scripts CGI acceder la URL:
 
-{{{
+'
 http://vm.scielo.br/cgi-bin/wxis.exe?hello
-}}}
+`
 
 CISIS Interface v5.4.02_p5/GC/512G/W/L4/M/32767/16/60/I - XML !IsisScript WWWISIS 7.1d[[BR]]
 CISIS Interface v5.4.02_p5/.iy0/Z/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W[[BR]]
