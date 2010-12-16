@@ -9,24 +9,24 @@
 == 2.2 - Instalando através de Subversion ==
 === 2.2.1 - Bajando de la última versión del repositorio ===
 # Acceder a: http://www.github.com/scieloorg/Web
-# Clicar en Download ** La última version sera bajada **
+# Clicar en el buton //Download// ** "La última version sera bajada" **
 # Descomprimir el archivo en la carpeta /var/www/scielo
 
-La estructura creada abajo la carpeta /home/scielo/www es:
+La estructura creada abajo la carpeta /var/www/scielo es:
 {{{
-/home/scielo/www/bases/
-/home/scielo/www/bases_modelo/
-/home/scielo/www/bases-work/
-/home/scielo/www/bases-work_modelo/
-/home/scielo/www/cgi-bin/
-/home/scielo/www/htdocs/
-/home/scielo/www/logs/
-/home/scielo/www/proc/
-/home/scielo/www/serial/
-/home/scielo/www/serial_modelo/ 
+bases/
+bases_modelo/
+bases-work/
+bases-work_modelo/
+cgi-bin/
+htdocs/
+logs/
+proc/
+serial/
+serial_modelo/ 
 }}}
-== 2.4 - Cambiar la versión de mx.exe e wxis.exe ==
-En la carpeta /home/scielo/www/proc/cisis
+== 2.4 - Añadir los paquetes de ISIS y WWWISIS en el directório de la aplicación ==
+En la carpeta /var/www/scielo/proc/cisis
 
 Bajar el paquete CISIS en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:
 http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1
@@ -34,7 +34,7 @@ http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1
 Para comprobar la versión de mx.exe: 
 
 {{{
-/home/scielo/www/proc/cisis#>./mx what
+/var/www/scielo/proc/cisis#>./mx what
 }}}
 
 
@@ -45,7 +45,7 @@ Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
 }}}
 
 
-En la carpeta /home/scielo/www/cgi-bin
+En la carpeta /var/www/scielo/cgi-bin
 
 Bajar el aplicativo Wxis.exe en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:
 http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 
@@ -68,7 +68,7 @@ WXIS release date: Sep 24 2008
 }}}
 
 
-== 2.5 - Configurar el archivo /home/scielo/www/htdocs/scielo.def.php ==
+== 2.5 - Configurar el archivo /var/www/scielo/htdocs/scielo.def.php ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
 
@@ -138,14 +138,14 @@ PATH_SCRIPTS=ScieloXML/
 PATH_GENIMG=/img/
 PATH_SERIMG=/img/revistas/
 PATH_SERIAL_HTML=/revistas/
-'''PATH_XSL=/home/scielo/www/htdocs/xsl/
-PATH_DATABASE=/home/scielo/www/bases/'''
+'''PATH_XSL=/var/www/scielo/htdocs/xsl/
+PATH_DATABASE=/var/www/scielo/bases/'''
 PATH_SETTINGS=
-'''PATH_PDF=/home/scielo/www/bases/pdf
-PATH_TRANSLATION=/home/scielo/www/bases/translation/
-PATH_HTDOCS=/home/scielo/www/htdocs/
-PATH_OAI=/home/scielo/www/htdocs/oai/
-PATH_PROC=/home/scielo/www/proc/'''
+'''PATH_PDF=/var/www/scielo/bases/pdf
+PATH_TRANSLATION=/var/www/scielo/bases/translation/
+PATH_HTDOCS=/var/www/scielo/htdocs/
+PATH_OAI=/var/www/scielo/htdocs/oai/
+PATH_PROC=/var/www/scielo/proc/'''
 {{{
 Los parámetros en negrita deberán ser cambiados solamente si el path de instalación del sitio SciELO
 es diferente del path que esta configurado por default.
@@ -158,7 +158,7 @@ ENABLE_CITATION_REPORTS_LINK=0
 ENABLE_SERVICES_LOG=0
 ENABLE_AUTH_USERS_LOG=0
 AUTH_USERS_LOG_FILENAME=auth_users_log
-''SERVICES_LOG_DIRECTORY=/home/scielo/www/logs/services''
+''SERVICES_LOG_DIRECTORY=/var/www/scielo/logs/services''
 SERVICES_LOG_ERROR_MAIL_ALERT=0
 #SERVICES_LOG_ERROR_MAIL_ALERT=!scielo@bireme.br
 SERVER_LOG=localhost
@@ -166,7 +166,7 @@ SCRIPT_LOG_NAME=scielolog/updateLog02.php
 SCRIPT_LOG_RUN=scielolog/scielolog03B2.php
 ACTIVATE_GOOGLE=0
 GOOGLE_CODE=UA-604844-1
-''PATH_LOG_CACHE=/home/scielo/www/bases/pages/sci_stat/''
+''PATH_LOG_CACHE=/var/www/scielo/bases/pages/sci_stat/''
 '''SCRIPT_TOP_TEN="!http://scielo-log.bireme.br/scielolog/ofigraph20.php?app=scielo" 
 SCRIPT_ARTICLES_PER_MONTH="!http://scielo-log.bireme.br/scielolog/ofigraph21.php?app=scielo"'''
 
@@ -183,7 +183,7 @@ SERVER_CACHE=localhost
 SERVER_PORT_CACHE=11211
 MAX_DAYS = 1
 MAX_SIZE = 9368709120
-''PATH_CACHE=/home/scielo/www/bases/pages/''
+''PATH_CACHE=/var/www/scielo/bases/pages/''
 CACHE_STATUS = off
 
 {{{
@@ -194,7 +194,7 @@ memcache.
 
 [SOCKET]
 ''SOCK_PORT=8899''
-''ACCESS_LOG_FILE=/home/scielo/www/bases/logs/socket_access_log.log''
+''ACCESS_LOG_FILE=/var/www/scielo/bases/logs/socket_access_log.log''
 ENABLE_ACCESS_LOG=0
 {{{
 El contenido de SOCK_PORT deberá ser configurado con el mismo número de puerto configurado en el Socket de 
@@ -262,7 +262,7 @@ ENABLED_MAIL_ALERT=0
 ENABLED_LOG_XML_ERROR=1
 MAILTO_XML_ERROR=!xxx@xxx.xxx
 NAMETO_XML_ERROR=SciELO
-''LOG_XML_ERROR_FILENAME=/home/scielo/www/bases/logs/xml_error_log.txt''
+''LOG_XML_ERROR_FILENAME=/var/www/scielo/bases/logs/xml_error_log.txt''
 
 
 [DIVULGACAO]
@@ -291,7 +291,7 @@ con el valor 0.
 }}}
 
 
-== 2.6 - Configurar el archivo /home/scielo/www/htdocs/applications/scielo-org/scielo.def.php para integración con portal SciELO Regional “!http://www.scielo.org” ==
+== 2.6 - Configurar el archivo /var/www/scielo/htdocs/applications/scielo-org/scielo.def.php para integración con portal SciELO Regional “!http://www.scielo.org” ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
 Renombrar el archivo scielo.def.php.template para scielo.def.php 
@@ -364,7 +364,7 @@ home="!http://www.scielo.org"
 
 [this]
 '''url="!http://vm.scielo.br"''' 
-'''path="/home/scielo/www/htdocs/applications/scielo-org"''' 
+'''path="/var/www/scielo/htdocs/applications/scielo-org"''' 
 relpath="/applications/scielo-org" 
 '''name=Brasil'''
 
@@ -389,10 +389,10 @@ IAHPATH = applications/scielo-org/iah
 METAIAHPATH = metaiah
 
 [LOGS]
-''SERVICESLOGPATH=/home/scielo/www/bases/logs/''
+''SERVICESLOGPATH=/var/www/scielo/bases/logs/''
 
 
-== 2.7 - Configurar el archivo /home/scielo/www/htdocs/iah/iah.def ==
+== 2.7 - Configurar el archivo /var/www/scielo/htdocs/iah/iah.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
 Renombrar el archivo iah.def.template para iah.def.php
@@ -413,8 +413,8 @@ Contenido del archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/br
 
 [PATH]
 PATH_DATA=/iah/
-'''PATH_CGI-BIN=/home/scielo/www/cgi-bin/iah/'''
-'''PATH_DATABASE=/home/scielo/www/bases/'''
+'''PATH_CGI-BIN=/var/www/scielo/cgi-bin/iah/'''
+'''PATH_DATABASE=/var/www/scielo/bases/'''
 
 {{{
 El contenido de “PATH_CGI-BIN” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.
@@ -453,7 +453,7 @@ MANAGER E-MAIL=!scielo@bireme.br
 MAINTENANCE=OFF
 REVERSE MODE=ON
 MULTI-LANGUAGE=ON
-''LOG_DATABASE=/home/scielo/www/bases/logdia/iahlog''
+''LOG_DATABASE=/var/www/scielo/bases/logdia/iahlog''
 
 {{{
 El contenido de “MANAGER E-MAIL” deberá ser cambiado por el email del administrador del nuevo sitio SciELO.
@@ -462,7 +462,7 @@ o nobody.
 }}}
 
 
-== 2.8 - Configurar el archivo /home/scielo/www/htdocs/iah/article.def ==
+== 2.8 - Configurar el archivo /var/www/scielo/htdocs/iah/article.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
 Renombrar el archivo article.def.template para article.def.php
@@ -535,22 +535,22 @@ FILE AFPAISPAIS.*=%path_database%iah/library/v677iah%lang%.*
 FILE AFPAISPAIS_KEY.*=%path_database%iah/library/v677iah%lang%.*
 ![/AOT]
 
-'''FILE HEADER.IAH=/home/scielo/www/cgi-bin/iah-styles/header.pft
-FILE QUERY.IAH=/home/scielo/www/cgi-bin/iah-styles/query.pft
-FILE LIST6003.PFT=/home/scielo/www/cgi-bin/iah-styles/list6003.pft
-FILE PROC.PFT=/home/scielo/www/htdocs/pfts/proc_split_mst.pft
-FILE iso.pft=/home/scielo/www/cgi-bin/iah-styles/fbiso.pft
-FILE abn.pft=/home/scielo/www/cgi-bin/iah-styles/fbabn.pft
-FILE van.pft=/home/scielo/www/cgi-bin/iah-styles/fbvan.pft
-FILE places.pft=/home/scielo/www/cgi-bin/iah-styles/place-generico.pft
-FILE month1.pft=/home/scielo/www/cgi-bin/iah-styles/month1.pft
-FILE month2.pft=/home/scielo/www/cgi-bin/iah-styles/month2.pft
-FILE scistyle.pft=/home/scielo/www/cgi-bin/iah-styles/scistyle.pft
-FILE AHBTOP.HTM=/home/scielo/www/cgi-bin/iah-styles/%lang%/ahbtop.htm
-FILE AHLIST.PFT=/home/scielo/www/cgi-bin/iah-styles/%lang%/ahlist.pft
-FILE ahlist.pft=/home/scielo/www/cgi-bin/iah-styles/%lang%/ahlist.pft'''
+'''FILE HEADER.IAH=/var/www/scielo/cgi-bin/iah-styles/header.pft
+FILE QUERY.IAH=/var/www/scielo/cgi-bin/iah-styles/query.pft
+FILE LIST6003.PFT=/var/www/scielo/cgi-bin/iah-styles/list6003.pft
+FILE PROC.PFT=/var/www/scielo/htdocs/pfts/proc_split_mst.pft
+FILE iso.pft=/var/www/scielo/cgi-bin/iah-styles/fbiso.pft
+FILE abn.pft=/var/www/scielo/cgi-bin/iah-styles/fbabn.pft
+FILE van.pft=/var/www/scielo/cgi-bin/iah-styles/fbvan.pft
+FILE places.pft=/var/www/scielo/cgi-bin/iah-styles/place-generico.pft
+FILE month1.pft=/var/www/scielo/cgi-bin/iah-styles/month1.pft
+FILE month2.pft=/var/www/scielo/cgi-bin/iah-styles/month2.pft
+FILE scistyle.pft=/var/www/scielo/cgi-bin/iah-styles/scistyle.pft
+FILE AHBTOP.HTM=/var/www/scielo/cgi-bin/iah-styles/%lang%/ahbtop.htm
+FILE AHLIST.PFT=/var/www/scielo/cgi-bin/iah-styles/%lang%/ahlist.pft
+FILE ahlist.pft=/var/www/scielo/cgi-bin/iah-styles/%lang%/ahlist.pft'''
 FILE LATTES.*=%path_database%lattes/lattes.*
-'''FILE citation.xml=/home/scielo/www/cgi-bin/iah-styles/fbisoXML.pft'''
+'''FILE citation.xml=/var/www/scielo/cgi-bin/iah-styles/fbisoXML.pft'''
 FILE issue.*=%path_database%issue/issue.*
 FILE facic.*=%path_database%issue/facic.*
 FILE artigo.*=%path_database%artigo/artigo.*
@@ -595,8 +595,8 @@ NAVIGATION BAR=OFF
 SEND RESULT BY EMAIL=ON
 
 [VARIABLES]
-'''VARIABLE APP_PATH=/home/scielo/www
-VARIABLE APP_REVISTAS_PATH=/home/scielo/www/htdocs/revistas/'''
+'''VARIABLE APP_PATH=/var/www/scielo
+VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/'''
 VARIABLE APP_REVISTAS_RELPATH=/revistas/
 VARIABLE APP_IMG_REVISTAS_RELPATH=/img/revistas/
 VARIABLE APP_IMG_RELPATH=/img/
@@ -607,7 +607,7 @@ Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft
 
 
 
-== 2.9 - Configurar el archivo /home/scielo/www/htdocs/iah/title.def ==
+== 2.9 - Configurar el archivo /var/www/scielo/htdocs/iah/title.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
 Renombrar el archivo article.def.template para article.def.php
@@ -627,17 +627,17 @@ Contenido del archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/br
 
 [FILE_LOCATION]
 ...
-'''FILE HEADER.IAH=/home/scielo/www/cgi-bin/iah-styles/header.pft
-FILE scistyle.pft=/home/scielo/www/cgi-bin/iah-styles/scistyle.pft
-FILE places.pft=/home/scielo/www/cgi-bin/iah-styles/place-generico.pft
-FILE iso.pft=/home/scielo/www/cgi-bin/iah-styles/fbsrc1.pft
-FILE van.pft=/home/scielo/www/cgi-bin/iah-styles/fbsrc1.pft
-FILE abn.pft=/home/scielo/www/cgi-bin/iah-styles/fbsrc1.pft'''
+'''FILE HEADER.IAH=/var/www/scielo/cgi-bin/iah-styles/header.pft
+FILE scistyle.pft=/var/www/scielo/cgi-bin/iah-styles/scistyle.pft
+FILE places.pft=/var/www/scielo/cgi-bin/iah-styles/place-generico.pft
+FILE iso.pft=/var/www/scielo/cgi-bin/iah-styles/fbsrc1.pft
+FILE van.pft=/var/www/scielo/cgi-bin/iah-styles/fbsrc1.pft
+FILE abn.pft=/var/www/scielo/cgi-bin/iah-styles/fbsrc1.pft'''
 ...
 
 [VARIABLES]
-'''VARIABLE APP_PATH=/home/scielo/www
-VARIABLE APP_REVISTAS_PATH=/home/scielo/www/htdocs/revistas/
+'''VARIABLE APP_PATH=/var/www/scielo
+VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 VARIABLE APP_REVISTAS_RELPATH=/revistas/
 VARIABLE APP_IMG_REVISTAS_RELPATH=/img/revistas/
 VARIABLE APP_IMG_RELPATH=/img/'''
@@ -669,55 +669,55 @@ El contenido en negrita debe ser el mismo valor configurado en el archivo htdocs
 
 Contenido del archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/browser/trunk/www/proc/transform/xslts.ini.template xslts.ini]
 
-'''SCI_SERIAL /home/scielo/www/htdocs/xsl/sci_serial.xsl
-SCI_ALPHABETIC /home/scielo/www/htdocs/xsl/sci_alphabetic.xsl
-SCI_ABSTRACT_HTML /home/scielo/www/htdocs/xsl/sci_abstract_html.xsl
-SCI_ABSTRACT_MATHML /home/scielo/www/htdocs/xsl/sci_abstract_mathml.xsl
-SCI_ARTTEXT_HTML /home/scielo/www/htdocs/xsl/sci_arttext_html.xsl
-SCI_ARTTEXT_MATHML /home/scielo/www/htdocs/xsl/sci_arttext_mathml.xsl
-SCI_COMMON /home/scielo/www/htdocs/xsl/sci_common.xsl
-SCI_ERROR /home/scielo/www/htdocs/xsl/sci_error.xsl
-SCI_HOME /home/scielo/www/htdocs/xsl/sci_home.xsl
-SCI_ISOREF /home/scielo/www/htdocs/xsl/sci_isoref.xsl
-SCI_ISSUES /home/scielo/www/htdocs/xsl/sci_issues.xsl
-SCI_ISSUETOC /home/scielo/www/htdocs/xsl/sci_issuetoc.xsl
-SCI_JOURNALSTAT /home/scielo/www/htdocs/xsl/sci_journalstat.xsl
-SCI_JSTAT /home/scielo/www/htdocs/xsl/sci_jstat.xsl
-SCI_MYSQLERROR /home/scielo/www/htdocs/xsl/sci_mysqlerror.xsl
-SCI_NAVEGATION /home/scielo/www/htdocs/xsl/sci_navegation.xsl
-SCI_PDF /home/scielo/www/htdocs/xsl/sci_pdf.xsl
-SCI_STAT /home/scielo/www/htdocs/xsl/sci_stat.xsl
-SCI_STATART /home/scielo/www/htdocs/xsl/sci_statart.xsl
-SCI_SUBJECT /home/scielo/www/htdocs/xsl/sci_subject.xsl
-SCI_STATISS /home/scielo/www/htdocs/xsl/sci_statiss.xsl
-CREATEBIBTEXTREFERENCE /home/scielo/www/htdocs/xsl/createBibTexReference.xsl
-CREATEENDNOTEREFERENCE /home/scielo/www/htdocs/xsl/createEndNoteReference.xsl
-CREATEPROCCITEREFERENCE /home/scielo/www/htdocs/xsl/createProCiteReference.xsl
-CREATEREFMANREFERENCE /home/scielo/www/htdocs/xsl/createRefManReference.xsl
-CREATEREFWORKSREFERENCE /home/scielo/www/htdocs/xsl/createRefWorksReference.xsl
-CREATERSS /home/scielo/www/htdocs/xsl/createRSS.xsl
-CREATEXMLREFERENCE /home/scielo/www/htdocs/xsl/createXMLReference.xsl
-CITED /home/scielo/www/htdocs/xsl/cited.xsl
-RELATED /home/scielo/www/htdocs/xsl/related.xsl
-SIMILAR /home/scielo/www/htdocs/xsl/similar.xsl
-SCI_REFLINKS /home/scielo/www/htdocs/xsl/sci_reflinks.xsl
-GETREFERENCEBYID /home/scielo/www/htdocs/xsl/getReferencebyId.xsl
-REFERENCE /home/scielo/www/htdocs/xsl/reference.xsl
-DATASUS /home/scielo/www/htdocs/xsl/datasus.xsl
-REPORT /home/scielo/www/htdocs/crossref/report.xsl
-IDENTIFY /home/scielo/www/htdocs/oai/Identify.xsl
-GETRECORD /home/scielo/www/htdocs/oai/GetRecord.xsl
-LISTIDENTIFIERS /home/scielo/www/htdocs/oai/ListIdentifiers.xsl
-LISTMETADATAFORMATS /home/scielo/www/htdocs/oai/ListMetadataFormats.xsl
-LISTRECORDS /home/scielo/www/htdocs/oai/ListRecords.xsl
-LISTSETS /home/scielo/www/htdocs/oai/ListSets.xsl
-OAI_COMMON /home/scielo/www/htdocs/oai/oai_common.xsl
-COMMENTS /home/scielo/www/htdocs/xsl/comments.xsl
-OAI_AGRIS_COMMON /home/scielo/www/htdocs/oai/oai_agris_common.xsl
-LISTRECORDS_AGRIS /home/scielo/www/htdocs/oai/ListRecords_agris.xsl
-GETRECORD_AGRIS /home/scielo/www/htdocs/oai/GetRecord_agris.xsl
-SCI_ARTMONTHYEARSTAT /home/scielo/www/htdocs/xsl/sci_artmonthyearstat.xsl
-SCIOFI_ARTMONTHYEARSTAT /home/scielo/www/htdocs/xsl/sciofi_artmonthyearstat.xsl'''
+'''SCI_SERIAL /var/www/scielo/htdocs/xsl/sci_serial.xsl
+SCI_ALPHABETIC /var/www/scielo/htdocs/xsl/sci_alphabetic.xsl
+SCI_ABSTRACT_HTML /var/www/scielo/htdocs/xsl/sci_abstract_html.xsl
+SCI_ABSTRACT_MATHML /var/www/scielo/htdocs/xsl/sci_abstract_mathml.xsl
+SCI_ARTTEXT_HTML /var/www/scielo/htdocs/xsl/sci_arttext_html.xsl
+SCI_ARTTEXT_MATHML /var/www/scielo/htdocs/xsl/sci_arttext_mathml.xsl
+SCI_COMMON /var/www/scielo/htdocs/xsl/sci_common.xsl
+SCI_ERROR /var/www/scielo/htdocs/xsl/sci_error.xsl
+SCI_HOME /var/www/scielo/htdocs/xsl/sci_home.xsl
+SCI_ISOREF /var/www/scielo/htdocs/xsl/sci_isoref.xsl
+SCI_ISSUES /var/www/scielo/htdocs/xsl/sci_issues.xsl
+SCI_ISSUETOC /var/www/scielo/htdocs/xsl/sci_issuetoc.xsl
+SCI_JOURNALSTAT /var/www/scielo/htdocs/xsl/sci_journalstat.xsl
+SCI_JSTAT /var/www/scielo/htdocs/xsl/sci_jstat.xsl
+SCI_MYSQLERROR /var/www/scielo/htdocs/xsl/sci_mysqlerror.xsl
+SCI_NAVEGATION /var/www/scielo/htdocs/xsl/sci_navegation.xsl
+SCI_PDF /var/www/scielo/htdocs/xsl/sci_pdf.xsl
+SCI_STAT /var/www/scielo/htdocs/xsl/sci_stat.xsl
+SCI_STATART /var/www/scielo/htdocs/xsl/sci_statart.xsl
+SCI_SUBJECT /var/www/scielo/htdocs/xsl/sci_subject.xsl
+SCI_STATISS /var/www/scielo/htdocs/xsl/sci_statiss.xsl
+CREATEBIBTEXTREFERENCE /var/www/scielo/htdocs/xsl/createBibTexReference.xsl
+CREATEENDNOTEREFERENCE /var/www/scielo/htdocs/xsl/createEndNoteReference.xsl
+CREATEPROCCITEREFERENCE /var/www/scielo/htdocs/xsl/createProCiteReference.xsl
+CREATEREFMANREFERENCE /var/www/scielo/htdocs/xsl/createRefManReference.xsl
+CREATEREFWORKSREFERENCE /var/www/scielo/htdocs/xsl/createRefWorksReference.xsl
+CREATERSS /var/www/scielo/htdocs/xsl/createRSS.xsl
+CREATEXMLREFERENCE /var/www/scielo/htdocs/xsl/createXMLReference.xsl
+CITED /var/www/scielo/htdocs/xsl/cited.xsl
+RELATED /var/www/scielo/htdocs/xsl/related.xsl
+SIMILAR /var/www/scielo/htdocs/xsl/similar.xsl
+SCI_REFLINKS /var/www/scielo/htdocs/xsl/sci_reflinks.xsl
+GETREFERENCEBYID /var/www/scielo/htdocs/xsl/getReferencebyId.xsl
+REFERENCE /var/www/scielo/htdocs/xsl/reference.xsl
+DATASUS /var/www/scielo/htdocs/xsl/datasus.xsl
+REPORT /var/www/scielo/htdocs/crossref/report.xsl
+IDENTIFY /var/www/scielo/htdocs/oai/Identify.xsl
+GETRECORD /var/www/scielo/htdocs/oai/GetRecord.xsl
+LISTIDENTIFIERS /var/www/scielo/htdocs/oai/ListIdentifiers.xsl
+LISTMETADATAFORMATS /var/www/scielo/htdocs/oai/ListMetadataFormats.xsl
+LISTRECORDS /var/www/scielo/htdocs/oai/ListRecords.xsl
+LISTSETS /var/www/scielo/htdocs/oai/ListSets.xsl
+OAI_COMMON /var/www/scielo/htdocs/oai/oai_common.xsl
+COMMENTS /var/www/scielo/htdocs/xsl/comments.xsl
+OAI_AGRIS_COMMON /var/www/scielo/htdocs/oai/oai_agris_common.xsl
+LISTRECORDS_AGRIS /var/www/scielo/htdocs/oai/ListRecords_agris.xsl
+GETRECORD_AGRIS /var/www/scielo/htdocs/oai/GetRecord_agris.xsl
+SCI_ARTMONTHYEARSTAT /var/www/scielo/htdocs/xsl/sci_artmonthyearstat.xsl
+SCIOFI_ARTMONTHYEARSTAT /var/www/scielo/htdocs/xsl/sciofi_artmonthyearstat.xsl'''
 
 
 En este archivo, todos los paths deberán ser cambiados por el path donde fue instalado el sitio SciELO.
@@ -727,7 +727,7 @@ En este archivo, todos los paths deberán ser cambiados por el path donde fue in
 #>vi proc/transform/transfLog.properties
 }}}
 
-java.util.logging.!FileHandler.pattern = /home/scielo/www/proc/transform/logs/java%u.log
+java.util.logging.!FileHandler.pattern = /var/www/scielo/proc/transform/logs/java%u.log
 
 En este archivo el path deberá ser cambiado por el path donde fue instalado el sitio SciELO
 Para poner en marcha el socket de transformación JAVA ejecutar el comando:
@@ -770,8 +770,8 @@ archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/browser/trunk/ww
 # #
 # variaveis com caminho para bases de dados utilizadas no processmento.
 # #
-'''export scielo_dir="/home/scielo/www"
-export scielo_proc="/home/scielo/www/proc"'''
+'''export scielo_dir="/var/www/scielo"
+export scielo_proc="/var/www/scielo/proc"'''
 export database_dir="$scielo_dir/bases"
 export cisis_dir="$scielo_dir/proc/cisis"
 
@@ -839,9 +839,9 @@ Contenido del archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/br
 ##################
 # variáveis com caminho para bases de dados utilizadas no processmento.
 ##################
-'''export database_title="/home/scielo/www/bases/title/title"
-export database_article="/home/scielo/www/bases/artigo/artigo"
-export database_issue="/home/scielo/www/bases/issue/issue"'''
+'''export database_title="/var/www/scielo/bases/title/title"
+export database_article="/var/www/scielo/bases/artigo/artigo"
+export database_issue="/var/www/scielo/bases/issue/issue"'''
 
 Cambiar el contenido de los parámetros “database_title, database_article, database_issue” por el path donde esta instalado el sitio SciELO.
 
@@ -899,8 +899,8 @@ Contenido del archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/br
 # --- #
 # variaveis com caminho para bases de dados utilizadas no processmento.
 # --- #
-'''export scielo_dir="/home/scielo/www"'''
-'''export scielo_proc="/home/scielo/www/proc"'''
+'''export scielo_dir="/var/www/scielo"'''
+'''export scielo_proc="/var/www/scielo/proc"'''
 export database_dir="$scielo_dir/bases"
 export conversor_dir="$scielo_dir/proc/scielo_crs"
 export cisis_dir="$scielo_dir/proc/cisis" 
@@ -967,7 +967,7 @@ Contenido de archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/bro
 
 ...
 [PATH]
-'''PATH_PROC=/home/scielo/www/proc/'''
+'''PATH_PROC=/var/www/scielo/proc/'''
 ...
 [LOG]
 '''ACTIVATE_LOG=1
@@ -976,7 +976,7 @@ ENABLE_STATISTICS_LINK=1
 SERVER_LOG=localhost'''
 SCRIPT_LOG_NAME=scielolog/updateLog02.php
 ...
-'''ACCESSSTAT_LOG_DIRECTORY=/home/scielo/www/bases/pages/sci_stat/'''
+'''ACCESSSTAT_LOG_DIRECTORY=/var/www/scielo/bases/pages/sci_stat/'''
 
 
 Para probar si la configuración fue hecha, verificar si en el final de las páginas de artículos contiene una tag HTML Del tipo “image”, ejemplo: 
