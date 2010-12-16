@@ -1,80 +1,95 @@
-# Instalación y Configuración
-[[english|instalacion_en]] | [[português|instalacion_pt]]
-# 1 - Definiciones de Prerrequisitos
+= SciELO Metodologia: Sitio Web: Instalación y Configuración =
 
-## 1.1 - Servidor Linux
+[http://svn.reddes.bvsalud.org/projects/scielo-metodologia Página inicial] > [wiki:es_scielo_tutorial Guías] > [wiki:SciELO_WebSite Sitio Web]
+= 1 - Definiciones de Prerrequisitos =
 
-* Una distribución nueva de Linux.
-* PHP 5.2.X
-* Apache 2.2.X
-* Modulos del PHP
-* libpng
-* zlib
-* XSL
-* XML
-* MYSQL
-* Subversion 
+== 1.1 - Servidor Linux ==
 
-# 2 - Preparación del ambiente y instalación
-
-## 2.1 - Crear la estructura de carpetas de la aplicación SciELO 
-
-Ejemplo: `mkdir -f /home/scielo`
+    * Una distribución nueva de Linux.
+    * PHP 5.2.X
+    * Apache 2.2.X
+    * Modulos del PHP
+     * libpng
+     * zlib
+     * XSL
+     * XML
+     * MYSQL
+    * Subversion 
 
 
-## 2.2 - Instalando através de Subversion
+[[BR]]
+= 2 - Preparación del ambiente y instalación =
 
-### 2.2.1 - Haciendo el export de la última versión del repositorio
+== 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
+
+
+Ejemplo:
+{{{ 
+#>mkdir -f /home/scielo
+}}}
+
+[[BR]]
+== 2.2 - Instalando através de Subversion ==
+
+
+''' 2.2.1 - Haciendo el export de la última versión del repositorio '''
+
 
 Listar las versiones de SciELO en el repositorio.
-
-`svn list http://svn.reddes.bvsalud.org/scielo-metodologia/tags/`
+{{{
+#>svn list http://svn.reddes.bvsalud.org/scielo-metodologia/tags/
+}}}
 
 Exportar el contenido de la ultima versión.
+{{{
+#>cd /home/scielo
+#>svn export http://svn.reddes.bvsalud.org/scielo-metodologia/tags/v5.8/www/
+}}}
 
-**cd /home/scielo**
-**svn export http://svn.reddes.bvsalud.org/scielo-metodologia/tags/v5.8/www/**
 
 La estructura creada abajo la carpeta /home/scielo/www es:
+{{{
+/home/scielo/www/bases/
+/home/scielo/www/bases_modelo/
+/home/scielo/www/bases-work/
+/home/scielo/www/bases-work_modelo/
+/home/scielo/www/cgi-bin/
+/home/scielo/www/htdocs/
+/home/scielo/www/logs/
+/home/scielo/www/proc/
+/home/scielo/www/serial/
+/home/scielo/www/serial_modelo/ 
+}}}
 
-**/home/scielo/www/bases/**
-**/home/scielo/www/bases_modelo/**
-**/home/scielo/www/bases-work/**
-**/home/scielo/www/bases-work_modelo/**
-**/home/scielo/www/cgi-bin/**
-**/home/scielo/www/htdocs/**
-**/home/scielo/www/logs/**
-**/home/scielo/www/proc/**
-**/home/scielo/www/serial/**
-**/home/scielo/www/serial_modelo/**
+[[BR]]
+== 2.4 - Cambiar la versión de mx.exe e wxis.exe ==
 
-## 2.4 - Cambiar la versión de mx.exe e wxis.exe 
-
-### En la carpeta /home/scielo/www/proc/cisis
+'''En la carpeta /home/scielo/www/proc/cisis'''[[BR]]
 
 Bajar el paquete CISIS en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:[[BR]]
 http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1
 
+[[BR]]
 Para comprobar la versión de mx.exe: 
+{{{
+/home/scielo/www/proc/cisis#>./mx what
+}}}
 
-**/home/scielo/www/proc/cisis#>./mx what**
-
-`
-CISIS Interface v5.2b/GC/W/L/M/32767/16/60/I - Utility MX
-CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/
+CISIS Interface v5.2b/GC/W/L/M/32767/16/60/I - Utility MX[[BR]]
+CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W[[BR]]
 Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
-`
 
-'''En la carpeta /home/scielo/www/cgi-bin'''
+[[BR]]
+'''En la carpeta /home/scielo/www/cgi-bin'''[[BR]]
 
 Bajar el aplicativo Wxis.exe en la versión compatible con las bases de datos (Claves grandes (16/60) o LIND (16/60)) en el sitio de Bireme:[[BR]]
 http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 
 
-Para saber la versión de wxis.exe y también saber si el Apache se configuró para ejecutar scripts CGI acceder la URL:
+Para saber la versión de wxis.exe y también saber si Apache se configuró para ejecutar scripts CGI es por URL:
 
-'
+{{{
 http://vm.scielo.br/cgi-bin/wxis.exe?hello
-`
+}}}
 
 CISIS Interface v5.4.02_p5/GC/512G/W/L4/M/32767/16/60/I - XML !IsisScript WWWISIS 7.1d[[BR]]
 CISIS Interface v5.4.02_p5/.iy0/Z/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W[[BR]]
@@ -113,7 +128,7 @@ Contenido del archivo: [http://reddes.bvsalud.org/projects/scielo-metodologia/br
 ''ADDRESS_1=Rua Botucatu, 862 - Vila Clementino''[[BR]]
 ''ADDRESS_2=04023-901 São Paulo SP''[[BR]]
 ''COUNTRY=Brasil''[[BR]]
-''PHONE_NUMBER="+55 11 5576-9863 begin_of_the_skype_highlighting              +55 11 5576-9863      end_of_the_skype_highlighting begin_of_the_skype_highlighting              +55 11 5576-9863      end_of_the_skype_highlighting"''[[BR]]
+''PHONE_NUMBER="+55 11 5576-9863 begin_of_the_skype_highlighting              +55 11 5576-9863      end_of_the_skype_highlighting begin_of_the_skype_highlighting              +55 11 5576-9863      end_of_the_skype_highlighting"''[[BR]]
 ''FAX_NUMBER="+55 11 5575-8868"''[[BR]]
 ''E_MAIL=!scielo@bireme.br''[[BR]]
 ''STANDARD_LANG=en''[[BR]][[BR]]
@@ -1053,5 +1068,4 @@ La periodicidad de actualización en el servidor de ftp.scielo.br es semanal, po
 1. PACKER, Abel Laerte. SciELO: metodología para la preparación, almacenamiento, diseminación y evaluación de revistas científicas electrônicas. In: Congreso Regional de Información en Ciencias de la Salud, 4 [online]. San José, 1998. Available from internet: <!http://www.bireme.br/cgi-bin/crics4w/text0?id=crics4-mr3-co3>.[[BR]]
 
 2. PACKER, Abel Laerte; et al. SciELO: uma metodologia para publicação eletrônica. Ciência da Informação [online]. 1998, v. 27, n. 2 [cited 2005 Set 21]. Available from: !http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-19651998000200002&tlng=en&lng=en&nrm=iso. ISSN 0100-1965.[[BR]]
-
 
