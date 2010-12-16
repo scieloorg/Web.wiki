@@ -134,7 +134,7 @@ PATH_DATABASE=/var/www/scielo/bases/
 **El contenido de “PATH_CGI-BIN” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.**
 **El contenido de “PATH_DATABASE” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.**
 
-(((
+{{{
 [HEADER]
 LOGO URL=www.scielo.br
 HEADER URL=www.scielo.br
