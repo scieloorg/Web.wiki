@@ -87,7 +87,7 @@ En ese punto serán configurados apenas parametros que permiten la utilización 
 ''ADDRESS_1=Rua Botucatu, 862 - Vila Clementino''
 ''ADDRESS_2=04023-901 São Paulo SP''
 ''COUNTRY=Brasil''
-''PHONE_NUMBER="+55 11 5576-9863 begin_of_the_skype_highlighting              +55 11 5576-9863      end_of_the_skype_highlighting begin_of_the_skype_highlighting              +55 11 5576-9863      end_of_the_skype_highlighting"''
+''PHONE_NUMBER="+55 11 5576-9863'
 ''FAX_NUMBER="+55 11 5575-8868"''
 ''E_MAIL=!scielo@bireme.br''
 ''STANDARD_LANG=en''
@@ -95,11 +95,14 @@ En ese punto serán configurados apenas parametros que permiten la utilización 
 }}}
 
 **El contenido de APP_NAME debrá ser consultado con el equipo de Bireme.**
+
 {{{
 [SCIELO]
 '''SERVER_SCIELO=vm.scielo.br'''
 }}}
+
 **El contenido de SERVER_SCIELO deberá ser cambiado por el dominio del sitio SciELO configurado en el APACHE.**
+
 {{{
 [PATH]
 PATH_XSL=/var/www/scielo/htdocs/xsl/
@@ -127,11 +130,9 @@ Copiar el archivo iah.def.template para iah.def.php
 PATH_CGI-BIN=/var/www/scielo/cgi-bin/iah/
 PATH_DATABASE=/var/www/scielo/bases/
 }}}
-**
-El contenido de “PATH_CGI-BIN” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.
 
-El contenido de “PATH_DATABASE” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.
-**
+**El contenido de “PATH_CGI-BIN” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.**
+**El contenido de “PATH_DATABASE” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.**
 
 (((
 [HEADER]
@@ -139,26 +140,23 @@ LOGO URL=www.scielo.br
 HEADER URL=www.scielo.br
 }}}
 
-**
-El contenido de “LOGO URL” deberá ser cambiado para el dominio de la aplicación SciELO configurado en el APACHE.
+**El contenido de “LOGO URL” deberá ser cambiado para el dominio de la aplicación SciELO configurado en el APACHE.**
+**El contenido de “HEADER URL” deberá ser cambiado para el dominio de la aplicación SciELO configurado en el APACHE**
 
-El contenido de “HEADER URL” deberá ser cambiado para el dominio de la aplicación SciELO configurado en el APACHE.
-**
 {{{
 [IAH]
 MANAGER E-MAIL=scielo@bireme.br
 LOG_DATABASE=/var/www/scielo/bases/logdia/iahlog
 }}}
-**
-El contenido de “MANAGER E-MAIL” deberá ser cambiado por el email del administrador del nuevo sitio SciELO.
 
-La carpeta configurada en el parámetro LOG_DATABASE deberá tener permisos de escrita para el usuario apache 
-o nobody.
-**
+**El contenido de “MANAGER E-MAIL” deberá ser cambiado por el email del administrador del nuevo sitio SciELO.**
+**La carpeta configurada en el parámetro LOG_DATABASE deberá tener permisos de escrita para el usuario apache o nobody.**
+
 == 2.7 - Configurar el archivo /var/www/scielo/htdocs/iah/article.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
-Renombrar el archivo article.def.template para article.def.php
+
+Copiar el archivo article.def.template para article.def.php
 
 {{{
 #>mv htdocs/iah/article.def.template htdocs/iah/article.def
@@ -190,9 +188,7 @@ VARIABLE APP_PATH=/var/www/scielo
 VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 }}}
 
-**
-Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft
-**
+**Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft**
 
 == 2.9 - Configurar el archivo /var/www/scielo/htdocs/iah/title.def ==
 
@@ -221,6 +217,4 @@ VARIABLE APP_PATH=/var/www/scielo
 VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 }}}
 
-**
-Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft
-**
+**Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft**
