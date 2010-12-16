@@ -1,16 +1,5 @@
 = SciELO Metodologia: Sitio Web: Instalación y Configuración =
 = 1 - Definiciones de Prerrequisitos =
-== 1.1 - Servidor Linux ==
-* Una distribución nueva de Linux.
-* PHP 5.2.X
-* Apache 2.2.X
-* Modulos del PHP
-** libpng
-** zlib
-** XSL
-** XML
-** MYSQL
-* Subversion 
 = 2 - Preparación del ambiente y instalación =
 == 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
 Ejemplo:
