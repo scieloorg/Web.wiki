@@ -60,8 +60,8 @@ Para comprobar la versión de mx.exe:
 **/home/scielo/www/proc/cisis#>./mx what**
 
 `
-CISIS Interface v5.2b/GC/W/L/M/32767/16/60/I - Utility MX[[BR]]
-CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W[[BR]]
+CISIS Interface v5.2b/GC/W/L/M/32767/16/60/I - Utility MX
+CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/
 Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
 `
 
