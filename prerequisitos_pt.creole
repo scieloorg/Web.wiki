@@ -1,5 +1,5 @@
-[[english|home_en]] | [[português|home_pt]]
 = Pré-requisitos =
+[[english|home_en]] | [[português|home_pt]]
 == Servidor Linux ==
 * Una distribución nueva de Linux.
 * PHP 5.2.X
