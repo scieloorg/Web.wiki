@@ -1,32 +1,24 @@
-= SciELO Metodologia: Sitio Web: Instalación y Configuración =
+= Instalación y Configuración =
 = 1 - Definiciones de Prerrequisitos =
 [[ver|prerequisitos_es]]
 = 2 - Preparación del ambiente y instalación =
 == 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
-Ejemplo:
-
+Ejemplo
 {{{
 #>mkdir -f /home/scielo
 }}}
-
 == 2.2 - Instalando através de Subversion ==
 === 2.2.1 - Haciendo el export de la última versión del repositorio ===
-
 Listar las versiones de SciELO en el repositorio.
-
 {{{
 #>svn list http://svn.reddes.bvsalud.org/scielo-metodologia/tags/
 }}}
-
 Exportar el contenido de la ultima versión.
-
 {{{
 #>cd /home/scielo
 #>svn export http://svn.reddes.bvsalud.org/scielo-metodologia/tags/v5.8/www/
 }}}
-
 La estructura creada abajo la carpeta /home/scielo/www es:
-
 {{{
 /home/scielo/www/bases/
 /home/scielo/www/bases_modelo/
@@ -39,7 +31,6 @@ La estructura creada abajo la carpeta /home/scielo/www es:
 /home/scielo/www/serial/
 /home/scielo/www/serial_modelo/ 
 }}}
-
 == 2.4 - Cambiar la versión de mx.exe e wxis.exe ==
 En la carpeta /home/scielo/www/proc/cisis
 
