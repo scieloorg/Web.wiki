@@ -1,1 +1,11 @@
 =Configuraciones Especiales
+== Procesamientos
+* [[Bibliometria|configespec_bibliometria_es]]
+* [[Estadísticas de Accesos|configespec_access_es]]
+* [[XML Google Scholar|configespec_googlescholar_es]]
+* [[Crossref DOI|configespec_crossrefdoi_es]]
+* [[DOAJ|configespec_doaj_es]]
+* [[SCIMAGO|configespec_scimago_es]]
+== Sítio Local
+* [[Envio de Bases|configespec_senddatabases_es]]
+* [[Envio de PDF y Imagenes|configespec_sendpdfimg_es]]
