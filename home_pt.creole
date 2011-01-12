@@ -1,4 +1,4 @@
-=SciELO Web
+=SciELO Web (Português)
 [[english|home_en]] | [[español|home]]
 ==Sobre
 O acesso adequado e atualizado a informação científico técnica é essencial para o desenvolvimento econômico e social, em especial para apoiar os processos de tomada de decisão no planejamento, formulação e aplicação de políticas pública e/ou para apoiar o desenvolvimento e a prática profissional. O resultado da investigação científica é comunicado e validado principalmente através da publicação em revistas científicas. Esse processo é valido para os países desenvolvidos ou em desenvolvimento. Entretanto, as revistas científicas de países em desenvolvimento enfrentam graves barreiras de distribuição e disseminação, o que limita o acesso e o uso da informação científica gerada localmente.
