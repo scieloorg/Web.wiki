@@ -1,4 +1,4 @@
-=Configuraciones Espaciales
+=Configuraciones Especiales
 == Procesamiento
 * [[Bibliometria|configespec_bibliometria_es]]
 * [[Estadísticas de Accesos|configespec_access_es]]
