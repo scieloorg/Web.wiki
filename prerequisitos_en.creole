@@ -1,7 +1,7 @@
 = Requirements
-[[english|home_en]] | [[português|home_pt]]
-== Servidor Linux
-* An up to date Linux distribution.
+[[españo|home_es]] | [[português|home_pt]]
+== Linux Server
+* An up to date Linux distribution. [[CentOS|prerequisitos_centos_en]] | [[Fedora|prerequisitos_fedora_en]] | [[Ubuntu|prerequisitos_ubuntu_en]]
 * PHP 5.2.X
 * Apache 2.2.X
 * PHP Modules
