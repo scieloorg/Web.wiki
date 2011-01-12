@@ -18,6 +18,6 @@ El tercer componente del Modelo es el desarrollo de alianzas entre los actores n
 El éxito en el desarrollo de la red SciELO de revistas científicas de América Latina y el Caribe en los próximos años contribuirá para que la información científica generada localmente quede rápidamente disponible, lo que contribuirá para el aumento del uso de la información científica y técnica en el proceso de toma de decisión en los diferentes niveles.
 ==Install Guide
 ===Requirements
-Manual de instalación de los prerequisitos del aplicativo. [[ver|prerequisitos_en]]
+Requirements installation guide. [[ver|prerequisitos_en]]
 ===Install
-Manual de instalación del aplicativo. [[ver|instalacao_en]]
+SciELO Web Installation guide. [[ver|instalacao_en]]
