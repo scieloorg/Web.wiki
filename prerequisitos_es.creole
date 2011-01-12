@@ -1,6 +1,6 @@
-= Pré-requisitos =
+= Prérequisitos
 [[english|home_en]] | [[português|home_pt]]
-== Servidor Linux ==
+== Servidor Linux
 * Una distribución nueva de Linux.
 * PHP 5.2.X
 * Apache 2.2.X
