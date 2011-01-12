@@ -1,5 +1,5 @@
-= Instalación y Configuración =
-= 1 - Definiciones de Prerrequisitos =
+= Install and Config
+= 1 - Definiciones de Prerrequisitos
 [[ver|prerequisitos_es]]
 = 2 - Preparación del ambiente y instalación =
 == 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
