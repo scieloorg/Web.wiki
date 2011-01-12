@@ -1,13 +1,13 @@
 = Requirements
 [[english|home_en]] | [[português|home_pt]]
 == Servidor Linux
-* Una distribución nueva de Linux.
+* An up to date Linux distribution.
 * PHP 5.2.X
 * Apache 2.2.X
-* Modulos del PHP
+* PHP Modules
 ** libpng
 ** zlib
 ** XSL
 ** XML
 ** MYSQL
-* Git 
+* Git Client
