@@ -1,18 +1,18 @@
 =Instalação e Configuração=
-=1 - Definiciones de Prerrequisitos=
+=1 - Definicões dos Pré-requisitos=
 [[ver|prerequisitos_pt]]
-=2 - Preparación del ambiente y instalación =
-==2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
+=2 - Preparação de ambiente e instalação =
+==2.1 - Criar a estrutura de diretórios da aplicação SciELO ==
 {{{
 #>mkdir -f /var/www/scielo
 }}}
-== 2.2 - Instalando através del GitHub ==
+== 2.2 - Instalando através do GitHub ==
 
-# Acceder a: http://www.github.com/scieloorg/Web
-# Clicar en el buton //Download// ** "La última version sera bajada" **
-# Descomprimir el archivo en la carpeta /var/www/scielo
+# Acessar: http://www.github.com/scieloorg/Web
+# Clicar no botão //Download// ** "A última versão será baixada" **
+# Descompactar o arquivo em um diretório temporário e posteriormente mover o conteúdo descompactado para o diretório da aplicação /var/www/scielo
 
-La estructura creada bajo la carpeta /var/www/scielo es:
+A estrutura copiada para /var/www/scielo deve ser:
 {{{
 bases/
 bases_modelo/
@@ -25,16 +25,19 @@ proc/
 serial/
 serial_modelo/ 
 }}}
-== 2.4 - Añadir los paquetes de ISIS y WWWISIS en el directório de la aplicación ==
-En la carpeta /var/www/scielo/proc/cisis
+== 2.4 - Incluir os pacote do ISIS e WWWISIS no diretório da aplicação ==
 
-Bajar el paquete CISIS del sitio de [[productos|http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1]] de BIREME. La versión recomendada es del LINDG4.
+No diretório /var/www/scielo/proc/cisis
 
-Para comprobar la versión de mx.exe: 
+Baixar o pacote do CISIS do site de  [[produtos|http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1]] da BIREME. A versão recomendada é a versão LINDG4.
+
+Para verificar a versão copiada do site de produtos da BIREME, executar: 
 
 {{{
 /var/www/scielo/proc/cisis#>./mx what
 }}}
+
+O resultado deve ser parecido com:
 
 {{{
 CISIS Interface v5.2b/GC/W/L/M/32767/16/60/I - Utility MX
@@ -42,17 +45,17 @@ CISIS Interface v5.2b/.iy0/Z/4GB/GIZ/DEC/ISI/UTL/INVX/B7/FAT/CIP/CGI/MX/W
 Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
 }}}
 
-En la carpeta /var/www/scielo/cgi-bin
+No diretório /var/www/scielo/cgi-bin
 
-Bajar el paquete WWWISIS del sitio de [[productos|http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 ]] de BIREME. La versión recomendada es del LINDG4.
+Baixar o pacote WWWISIS do site de [[produtos|http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 ]] da BIREME. A versão recomendada e a versão LINDG4.
 
-Para comprobar la versión de wxis.exe y también comprobar si el //Apache// se configuró correctamente para ejecutar scripts CGI, acceder la URL:
+Para verificar a versão do WWWISIS e também comprovar se o //Apache// foi configurado corretamente para executar scripts cgi, acessar a url:
 
 {{{
-http://vm.scielo.br/cgi-bin/wxis.exe?hello
+http://localhost/cgi-bin/wxis.exe?hello
 }}}
 
-El resultado deveberá ser como:
+O resultado deverá ser parecido com:
 
 {{{
 CISIS Interface v5.4.02_p5/GC/512G/W/L4/M/32767/16/60/I - XML !IsisScript WWWISIS 7.1d
@@ -64,21 +67,20 @@ Copyright (c)BIREME/PAHO 2008. [!http://bvsmodelo.bvsalud.org/php/level.php?lang
 WXIS release date: Sep 24 2008
 }}}
 
-== 2.5 - Configuración inicial del archivo /var/www/scielo/htdocs/scielo.def.php ==
+== 2.5 - Configuração inicial do arquivo /var/www/scielo/htdocs/scielo.def.php ==
 
-Este es un tema que requiere mayor atención, puesto que hay que configurar muchos parámetros.
+Copiar o arquivo scielo.def.php.template para scielo.def.php
 
-Copiar el archivo scielo.def.php.template para scielo.def.php
 {{{
-#>cp htdocs/scielo.def.php.template htdocs/scielo.def.php
-#>vi htdocs/scielo.def.php
+#>cp /var/www/scielo/htdocs/scielo.def.php.template /var/www/scielo/htdocs/scielo.def.php
+#>vi var/www/scielo/htdocs/scielo.def.php
 }}}
 
-El archivo esta organizado en secciones identificadas por '''[ ]''', donde cada sección tiene un grupo de variables .
+O arquivo esta organizado em sessões identificadas por '''[ ]''', onde cada sessão possui um grupo de variáveis.
 
-En ese punto serán configurados apenas parametros que permiten la utilización de los componentes basicos del sitios SciELO. Para configuración de servicios especificos como, Bibliometria, Estadísticas de Accesos, SCIMAGO, Google Scholar, Crossref, Cache, y otros migrar la página de configuraciones especiales [[ver|configespec_pt]].
+Neste ponto serão configurados apenas parâmetros que permitem a utilização de componentes básicos do site SciELO. Para configuração de serviços específicos como, Bibliometria, Estatísticas de Acesso, SCIMAGO, Google Scholar, Crossref, Cache e outros acessar a página de configurações especiais [[ver|configespec_pt]]
 
-** Configuración de identificación básica de la instalación **
+** Configuração de identificação básica do site SciELO **
 {{{
 [SITE_INFO]
 ''SITE_NAME=SciELO - Scientific Electronic Library Online''
@@ -94,14 +96,14 @@ En ese punto serán configurados apenas parametros que permiten la utilización 
 '''APP_NAME=scielo'''
 }}}
 
-**El contenido de APP_NAME debrá ser consultado con el equipo de Bireme.**
+** O conteúdo de APP_NAME deverá ser consultado con a equipe técnica da SciELO. **
 
 {{{
 [SCIELO]
-'''SERVER_SCIELO=vm.scielo.br'''
+'''SERVER_SCIELO=localhost'''
 }}}
 
-**El contenido de SERVER_SCIELO deberá ser cambiado por el dominio del sitio SciELO configurado en el APACHE.**
+**O conteúdo de SERVER_SCIELO deverá ser substituido pelo domínio do site SciELO configurado no APACHE.**
 
 {{{
 [PATH]
@@ -114,15 +116,13 @@ PATH_OAI=/var/www/scielo/htdocs/oai/
 PATH_PROC=/var/www/scielo/proc/
 }}}
 
-== 2.6 - Configurar el archivo /var/www/scielo/htdocs/iah/iah.def ==
+== 2.6 - Configurar o arquivo /var/www/scielo/htdocs/iah/iah.def ==
 
-Este es un tema que requiere mayor atención, puesto que hay que configurar muchos parámetros.
-
-Copiar el archivo iah.def.template para iah.def.php
+Copiar o arquivo iah.def.template para iah.def.php
 
 {{{
-#>cp htdocs/iah/iah.def.template htdocs/iah/iah.def
-#>vi htdocs/iah/iah.def
+#>cp /var/www/scielo/htdocs/iah/iah.def.template /var/www/scielo/htdocs/iah/iah.def
+#>vi /var/www/scielo/htdocs/iah/iah.def
 }}}
 
 {{{
@@ -131,17 +131,17 @@ PATH_CGI-BIN=/var/www/scielo/cgi-bin/iah/
 PATH_DATABASE=/var/www/scielo/bases/
 }}}
 
-**El contenido de “PATH_CGI-BIN” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.**
-**El contenido de “PATH_DATABASE” deberá ser cambiado para el path de la aplicación SciELO configurado en el APACHE.**
+**O conteúdo de “PATH_CGI-BIN” deverá ser substituido para o caminho da aplicação SciELO configurado no APACHE.**
+**O conteúdo de “PATH_DATABASE” deverá ser substituido para o caminho da aplicação SciELO configurado no APACHE.**
 
 {{{
 [HEADER]
-LOGO URL=www.scielo.br
-HEADER URL=www.scielo.br
+LOGO URL=localhost
+HEADER URL=localhost
 }}}
 
-**El contenido de “LOGO URL” deberá ser cambiado para el dominio de la aplicación SciELO configurado en el APACHE.**
-**El contenido de “HEADER URL” deberá ser cambiado para el dominio de la aplicación SciELO configurado en el APACHE**
+**O conteúdo de “LOGO URL” deverá ser substituido para o domínio da aplicação SciELO configurado no APACHE.**
+**O conteúdo de “HEADER URL” deverá ser substituido para o domínio da aplicação SciELO configurado no APACHE.**
 
 {{{
 [IAH]
@@ -149,18 +149,16 @@ MANAGER E-MAIL=scielo@bireme.br
 LOG_DATABASE=/var/www/scielo/bases/logdia/iahlog
 }}}
 
-**El contenido de “MANAGER E-MAIL” deberá ser cambiado por el email del administrador del nuevo sitio SciELO.**
-**La carpeta configurada en el parámetro LOG_DATABASE deberá tener permisos de escrita para el usuario apache o nobody.**
+**O conteúdo de “MANAGER E-MAIL” deverá ser substituido pelo email do administrador do novo site SciELO.**
+**O diretório configurado en LOG_DATABASE deverá ter permissões de escrita para o usuario apache, daemon ou nobody.**
 
-== 2.7 - Configurar el archivo /var/www/scielo/htdocs/iah/article.def ==
+== 2.7 - Configurar o arquivo /var/www/scielo/htdocs/iah/article.def ==
 
-Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
-
-Copiar el archivo article.def.template para article.def.php
+Copiar o arquivo article.def.template para article.def.php
 
 {{{
-#>mv htdocs/iah/article.def.template htdocs/iah/article.def
-#>vi htdocs/iah/article.def
+#>cp /var/www/scielo/htdocs/iah/article.def.template /var/www/scielo/htdocs/iah/article.def
+#>vi /var/www/scielo/htdocs/iah/article.def
 }}}
 
 {{{
@@ -188,17 +186,15 @@ VARIABLE APP_PATH=/var/www/scielo
 VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 }}}
 
-**Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft**
+**Ajustar os paths dos parâmetros acima para o path da aplicação SciELO configurado no APACHE**
 
-== 2.9 - Configurar el archivo /var/www/scielo/htdocs/iah/title.def ==
+== 2.9 - Configurar o arquivo /var/www/scielo/htdocs/iah/title.def ==
 
-Este es un tema que requiere mayor atención, puesto que hay que configurar muchos parámetros.
-
-Copiar el archivo article.def.template para article.def.php
+Copiar o arquivoarticle.def.template para article.def.php
 
 {{{
-#>cp htdocs/iah/title.def.template htdocs/iah/title.def
-#>vi htdocs/iah/title.def
+#>cp var/www/scielo/htdocs/iah/title.def.template /var/www/scielo/htdocs/iah/title.def
+#>vi /var/www/scielo/htdocs/iah/title.def
 }}}
 
 {{{
@@ -217,4 +213,4 @@ VARIABLE APP_PATH=/var/www/scielo
 VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 }}}
 
-**Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft**
+**Ajustar os paths dos parâmetros acima para o path da aplicação SciELO configurado no APACHE**
