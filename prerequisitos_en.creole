@@ -1,4 +1,4 @@
-= Pré-requisitos
+= Requirements
 [[english|home_en]] | [[português|home_pt]]
 == Servidor Linux
 * Una distribución nueva de Linux.
