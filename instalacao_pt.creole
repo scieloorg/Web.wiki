@@ -132,6 +132,7 @@ PATH_DATABASE=/var/www/scielo/bases/
 }}}
 
 **O conteúdo de “PATH_CGI-BIN” deverá ser substituido para o caminho da aplicação SciELO configurado no APACHE.**
+
 **O conteúdo de “PATH_DATABASE” deverá ser substituido para o caminho da aplicação SciELO configurado no APACHE.**
 
 {{{
@@ -141,6 +142,7 @@ HEADER URL=localhost
 }}}
 
 **O conteúdo de “LOGO URL” deverá ser substituido para o domínio da aplicação SciELO configurado no APACHE.**
+
 **O conteúdo de “HEADER URL” deverá ser substituido para o domínio da aplicação SciELO configurado no APACHE.**
 
 {{{
@@ -150,6 +152,7 @@ LOG_DATABASE=/var/www/scielo/bases/logdia/iahlog
 }}}
 
 **O conteúdo de “MANAGER E-MAIL” deverá ser substituido pelo email do administrador do novo site SciELO.**
+
 **O diretório configurado en LOG_DATABASE deverá ter permissões de escrita para o usuario apache, daemon ou nobody.**
 
 == 2.7 - Configurar o arquivo /var/www/scielo/htdocs/iah/article.def ==
