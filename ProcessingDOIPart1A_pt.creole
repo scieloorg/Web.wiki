@@ -1,20 +1,21 @@
-=Processamento DOI. Parte 1. Sem controle de orçamento=
+==Processamento DOI. Parte 1. Sem controle de orçamento==
 
 {{{
 Uma vez executado este processamento, não usar o processamento com controle de orçamento
 }}}
 
 
-Este processamento faz o registo de cada DOI de cada artigo da base SciELO.
-
-Genera los XML de todos los artículos y los envia, sin considerar un presupuesto.
+Este processamento faz o registo de cada DOI de cada artigo da base SciELO, gerando um arquivo XML por artigo e os enviando para o registro do DOI no [[http://www.crossref.org|CrossRef]].
 
 {{{
-IMPORTANTE: DESPUÉS DE ELEGIR UNO DE LOS MODOS, MANTENERSE EJECUTANDO LO MISMO PARA QUE LOS INFORMES MANTENGANSE CONFIABLES.
+Uma vez executado este processamento, não usar o processamento com controle de orçamento
 }}}
-=== 3.1. Configuración === #P1SPCFG
-==== Archivo proc/scielo_crs/shs/crossref_config.sh ====
-Editar el archivo, ingresando o cambiando los valores de:[[BR]]
+
+
+===1. Configuração===
+==== Arquivo proc/scielo_crs/shs/crossref_config.sh ====
+Editar o arquivo, inserindo ou modificando os valores de:
+
 {{{
 #variaveis com dados de conexao ao crossref
 crossrefUserName=VALOR_USER_NAME
@@ -24,47 +25,66 @@ depositor_prefix=VALOR_PREFIX
 depositor_email=VALOR_EMAIL
 depositor_url=VALOR_SCIELO_SITE
 }}}
-Siendo:
-||VALOR_USER_NAME  ||	Nombre de usuario proveído por [http://www.crossref.org CrossRef]||
-||VALOR_CONTRASENA|| 	Contraseña proveída por [http://www.crossref.org CrossRef]||
-||VALOR_INSTITUTION||	Nombre de la institución que va a enviar el registro de DOI a !CrossRef. Ej.: BIREME/OPS/OMS ||
-||VALOR_PREFIX||	Prefijo que compone el DOI, proveído por [http://www.crossref.org/02publishers/doi-guidelines.pdf DOI Guidelines]||
-||VALOR_EMAIL||	Cuenta de correo electrónico creado exclusivamente para recibir retornos de procesamiento de DOI en !CrossRef||
-||VALOR_SCIELO_SITE||	Dirección del sitio SciELO que provee los datos a !CrossRef||
-=== 3.2. Cuándo ejecutar === #P1SP2
-Este proceso debe ser ejecutado después de haber sido procesado GeraPadrao.bat, es decir, siempre que haya nuevos registros en la base de artículos. PERO JAMÁS PROCESAR MIENTRAS ESTÉ PROCESANDO GeraPadrao.bat.[[BR]]
-=== 3.3. Dónde está === #P1SP3
-Este proceso está en proc/scielo_crs/shs/xref_run.sh[[BR]]
-=== 3.4. Cómo ejecutar === #P1SP4
-Se ejecuta desde proc/scielo_crs/shs/.[[BR]]
-Comando:[[BR]]
+
+Sendo:
+||VALOR_USER_NAME  ||	Nome de usuario fornecido por [[http://www.crossref.org |CrossRef]]||
+||VALOR_CONTRASENA|| 	Senha fornecida por CrossRef||
+||VALOR_INSTITUTION||	Nome da instituição responsável por fazer o registro de DOI no CrossRef. Ex.: SciELO Brasil ||
+||VALOR_PREFIX||	Prefixo que compõe o DOI, fornecido por CrossRef. [[http://www.crossref.org/02publishers/doi-guidelines.pdf|DOI Guidelines]]||
+||VALOR_EMAIL||	Conta de correio eletrônico criado exclusivamente para receber respostas ao processamento de DOI  no CrossRef||
+||VALOR_SCIELO_SITE||	Endereço do site que fornece os dados a CrossRef||
+
+===2. Quando executar===
+Este processo deve ser executado depois de ter sido processado GeraPadrao.bat, ou seja, sempre que há novos registros na base de artigos. MAS JAMAIS PROCESSAR ENQUANTO ESTÁ PROCESSANDO GeraPadrao.bat.
+
+===3. Onde está===
+Este processamento está em proc/scielo_crs/shs/xref_run.sh
+
+===4. Como executar===
+Entre no diretorio proc/scielo_crs/shs/.
+
+Execute o comando:
+
 {{{
 ./xref_run.sh <ISSN_OR_PID>
 }}}
-dónde <ISSN_OR_PID > es opcional, puede ser un ISSN de una revista, parte de un PID de número o un PID. Si no está, genera para todos los artículos a aquellos todavía no fueron generado el XML.
-=== 3.5. Resultados del procesamiento ===  #P1SP5
-==== Informe de requisiciones de DOI ====
-Acceder a la dirección electrónica  http://SITIO_SCIELO/crossref (donde SITIO_SCIELO es el valor del dominio de la instancia SciELO, ej.: www.scielo.br) para consultar el informe de requisiciones de DOI. La interfaz de consulta es auto explicativa.
 
-==== XML de los artículos ====
-Los ficheros XML son generados en proc/scielo_crs/output/crossref/.[[BR]]
-La estructura de las carpetas son: ISSN/ANIO/NUMERO/ARTICULO/xml.
-==== LOG de los errores detectados en el XML: ====
-Después de cada procesamiento es necesario revisar el archivo proc/scielo_crs/output/crossref /report_error.txt, que indica todos los artículos que no fueron enviados porque presentaron algún tipo de error.[[BR]]
-La información que entrega es:
+onde <ISSN_OR_PID>, que é opcional, pode ser um ISSN de um periódico, ou PID de um número ou de artigo.
+
+Sem este parâmetro executará para todos os artigos da base.
+
+
+===5. Resultados do processamento===
+
+====5.1 Relatorio de Registro de DOI ====
+Acesse http://SITIO_SCIELO/crossref (onde SITIO_SCIELO é o valor do dominio da instancia SciELO, ex.: www.scielo.br) para consultar o relatorio de registro de DOI. 
+
+====5.2 XML dos artigos ====
+Os arquivos XML são gerados em proc/scielo_crs/output/crossref/.
+A estrutura das pastas é: ISSN/ANO/NUMERO/ARTIGO/xml.
+
+====5.3 LOG dos erros detectados nos arquivos XML: ====
+Depois de cada processamento é necessario revisar o arquivo proc/scielo_crs/output/crossref/report_error.txt, que indica todos os artigos que não foram enviados porque apresentaram algum tipo de erro.
+
+Exemplo:
 {{{
 PID=S0717-73562009000100001
 log file: ../output/crossref/log/validationErrors_200907151502S0717-73562009000100001.log
-fecha de procesamiento: 2009000100001
+data de processamento: 2009000100001
 }}}
-====  Base crossref_DOIReport ====
-En proc/scielo_crs/databases/crossref/crossref_DOIReport está la base resultante de este procesamiento.[[BR]]
-En esta base se almacena el resultado del envío de cada registro, que corresponde a un registro por cada artículo enviado.[[BR]]
-Visualizando la base con mx desde proc/scielo_crs/shs, con la instrucción[[BR]]
+
+====5.4  Base crossref_DOIReport ====
+Em proc/scielo_crs/databases/crossref/crossref_DOIReport está a base resultante deste processamento.
+
+Nesta base se armazena o resultado de registro de cada DOI.
+
+Veja o comando para visualizar a base com mx a partir da pasta proc/scielo_crs/shs:
+
 {{{
 ../../cisis/mx ../databases/crossref/crossref_DOIReport 
 }}}
-La información a visualizar es:[[BR]]
+
+A informação mostrada é:
 {{{
 mfn=     2 
  30  "new"
@@ -73,8 +93,8 @@ mfn=     2
  10  "20090714 110457 2 194"
 }}}
 Descripción de campos:
-||30  ||	Indica el estado lo cual puede ser new (para recién enviados) o update (cuando son reenviados). ||
-||930||	Indica el resultado de evaluación del XML (formato y DTD) ||
-||880||	Corresponde al PID del artículo. ||
-||10||	Fecha y hora de envío. ||
+||30  ||Indica o status. Valores: new (para enviados pela primeira vez) ou update (reenviados). ||
+||930||	Indica o resultado da avaliação do arquivo XML (formato e DTD) ||
+||880||	Corresponde ao PID do artigo. ||
+||10||	Data e hora de envio. ||
 
