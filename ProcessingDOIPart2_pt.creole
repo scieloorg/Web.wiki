@@ -1,11 +1,10 @@
-
 [[Processamento DOI|https://github.com/scieloorg/Web/wiki/ProcessingDOI_pt]]
 
 == Parte 2: Consulta de DOI ==
 
 Este processamento faz a consulta à base gerada pelo processamento da Parte 1 (Base crossref_DOIReport). Esta base indica se o registro de cada DOI foi executado com sucesso ou falha. Baseado na falha ou sucesso do registro de cada DOI, é gerada uma base doi que é consultada pelo site SciELO. Então se o doi foi registrado com sucesso será apresentado no site SciELO.
 
-=== 1. Configuração === 
+===1. Configuração === 
 Usa o mesmo arquivo de configuração da Parte 1.
 
 {{{
@@ -35,13 +34,15 @@ Este processamento deve ser executado depois de ter sido executado a Parte 1, te
 Este processamento está em proc/doi.
 
 ===4. Criação de um arquivo <scilista>===
-Este processamento precisa de um arquivo <scilista>, que pode ser gerado manual ou automaticamente.
+O processamento de Consulta de DOI tem como parâmetro o arquivo <scilista>, que pode ser gerado manual ou automaticamente.
 
 <scilista> é um arquivo que contém uma lista de fascículos cujos DOI serão apresentados no site.
 
-
 O formato deste arquivo é uma lista de:
-acronimos volume_numero PID_de_fascículo
+
+{{{acronimos volume_numero PID_de_fascículo}}}
+
+**A última linha tem que ser vazia.**
 
 Exemplo:
 {{{
@@ -54,45 +55,39 @@ neuro v20n1 S1130-147320090001
 Use um arquivo em branco ou um já existente e escreva no seu conteúdo como descrito acima.
 
 ====4.2 Criação automática====
+#Entre na pasta proc.
+#Escolha um valor para <scilista>, que é o caminho completo ou apenas o nome de um arquivo. 
+   **Atenção: **Se o arquivo já existe, será substituído.
+#Execute o comando:./doi/scilista/scilista4art.bat <scilista>
 
-Después de obtener una scilista, que es un fichero conteniendo un listado de acrónimo espacio volumen_numero espacio S seguido por PID del numero.
-La última línea tiene que ser vacía.
-Ejemplo:[[BR]]
+Exemplos:
 {{{
-neuro v19n6 S1130-147320080006
-
+./doi/scilista/scilista4art.bat lista_janeiro_2011.txt
+./doi/scilista/scilista4art.bat temp/lista_janeiro_2011.txt
+./doi/scilista/scilista4art.bat /home/scielo/temp/lista_janeiro_2011.txt
 }}}
-====4.1 Criação um arquivo <scilista>====
+#Verifique se o conteúdo do arquivo está de acordo com o descrito.
 
-Este fichero puede ser un fichero editable manualmente o generado por doi/scilista/scilista4art.bat.
-==== Cómo generar una scilista automáticamente ====
-Desde proc, ejecutar ./doi/scilista/scilista4art.bat <scilista>, dónde <scilista> es el nombre/ruta del fichero scilista a ser generado.
+===5. Como executar===
+#Entre na pasta proc.
+#Use o arquivo <scilista>, aquele que foi criado manual ou automaticamente. (Leia a seção 4 desta página)
+#Execute o comando:
 
-
-
-Entre na pasta proc.
-Este processamento usa um arquivo <scilista>, que pode ser gerado manual ou automaticamente.
-
-Comando:
 {{{
 ./doi/create/doi4art.bat <scilista>
 }}}
-onde <scilista> é um arquivo que contém uma lista de fascículos a serem processados
 
-Después de obtener una scilista, que es un fichero conteniendo un listado de acrónimo espacio volumen_numero espacio S seguido por PID del numero.
-La última línea tiene que ser vacía.
-Ejemplo:[[BR]]
+no lugar de **<scilista>** coloque o nome ou caminho completo do arquivo gerado (seção 4).
+
+===6. Resultados do procesamento ===
+Este processamento gera bases em bases-work/doi/, 
+com a seguinte estrutura **<acron>/<volume_numero>/<volume_numero>**.
+Exemplo:
 {{{
-neuro v19n6 S1130-147320080006
-
+bases-work/doi/neuro/v20n1/v20n1
+bases-work/doi/neuro/v19n1/v19n1
 }}}
+===7. Apresentação do DOI ===
+#Copie a pasta bases-work/doi para bases/doi do servidor público.
+#Depois desta copia, verifique se os DOI estão presentes no site.
 
-Este fichero puede ser un fichero editable manualmente o generado por doi/scilista/scilista4art.bat.
-==== Cómo generar una scilista automáticamente ====
-Desde proc, ejecutar ./doi/scilista/scilista4art.bat <scilista>, dónde <scilista> es el nombre/ruta del fichero scilista a ser generado.
-
-
-=== 5. 5. Resultados del procesamiento === #P25
-Este procesamiento va a generar bases en bases-work/doi/, con la siguiente estructura de <acron>/<issue>/<issue>.[[BR]]
-Se copia la carpeta bases-work/doi para bases/doi del servidor público.[[BR]]
-Después de esta copia, verificar si los DOI están presentes en el sitio.[[BR]]
