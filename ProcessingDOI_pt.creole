@@ -1,4 +1,3 @@
-
 =Processamento DOI= 
 
 Este documento explica o que são e como se executam para a base SciELO os processamentos de DOI:
@@ -37,6 +36,15 @@ Então se o doi foi registrado com sucesso será apresentado no site SciELO.
 
 [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt|Parte 2]]
 
+
+
+----
+==Guias dos processamentos==
+* Parte 1:[[s]]
+** [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1A_pt|Registro sem o controle do orçamento]]
+** [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1B_pt|Registro com o controle do orçamento]]
+* Parte 2:
+** [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt|Consulta de DOI]]
 
 
 ----
