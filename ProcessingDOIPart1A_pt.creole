@@ -1,5 +1,5 @@
 
-[[https://github.com/scieloorg/Web/wiki/ProcessingDOI_pt|Processamento DOI]] 
+[[Processamento DOI|https://github.com/scieloorg/Web/wiki/ProcessingDOI_pt]] 
 
 
 ==Processamento DOI. Parte 1. Sem controle de orçamento==
@@ -9,7 +9,7 @@ Uma vez executado este processamento, não usar o processamento com controle de 
 }}}
 
 
-Este processamento faz o registo de cada DOI de cada artigo da base SciELO, gerando um arquivo XML por artigo e os enviando para o registro do DOI no [[http://www.crossref.org|CrossRef]].
+Este processamento faz o registo de DOI de cada artigo da base SciELO, gerando um arquivo XML por artigo e os enviando para  [[http://www.crossref.org|CrossRef]].
 
 {{{
 Uma vez executado este processamento, não usar o processamento com controle de orçamento
@@ -17,8 +17,7 @@ Uma vez executado este processamento, não usar o processamento com controle de 
 
 
 ===1. Configuração===
-==== Arquivo proc/scielo_crs/shs/crossref_config.sh ====
-Editar o arquivo, inserindo ou modificando os valores de:
+Editar o arquivo proc/scielo_crs/shs/crossref_config.sh, inserindo ou modificando os valores de:
 
 {{{
 #variaveis com dados de conexao ao crossref
@@ -31,10 +30,10 @@ depositor_url=VALOR_SCIELO_SITE
 }}}
 
 Sendo:
-||VALOR_USER_NAME  ||	Nome de usuario fornecido por [[http://www.crossref.org |CrossRef]]||
+||VALOR_USER_NAME  ||	Nome de usuario fornecido por CrossRef||
 ||VALOR_CONTRASENA|| 	Senha fornecida por CrossRef||
 ||VALOR_INSTITUTION||	Nome da instituição responsável por fazer o registro de DOI no CrossRef. Ex.: SciELO Brasil ||
-||VALOR_PREFIX||	Prefixo que compõe o DOI, fornecido por CrossRef. [[http://www.crossref.org/02publishers/doi-guidelines.pdf|DOI Guidelines]]||
+||VALOR_PREFIX||	Prefixo que compõe o DOI, fornecido por CrossRef. ||
 ||VALOR_EMAIL||	Conta de correio eletrônico criado exclusivamente para receber respostas ao processamento de DOI  no CrossRef||
 ||VALOR_SCIELO_SITE||	Endereço do site que fornece os dados a CrossRef||
 
