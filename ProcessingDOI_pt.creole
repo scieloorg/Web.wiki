@@ -1,4 +1,4 @@
-=Processamento DOI= 
+==Processamento DOI==
 
 Este documento explica o que são e como se executam para a base SciELO os processamentos de DOI:
 * Parte 1: Registro de DOI (CrossRef Deposit). Gera arquivos XML e os envia a CrossRef.
