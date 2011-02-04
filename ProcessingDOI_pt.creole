@@ -1,6 +1,6 @@
-= Procesos SciELO / !CrossRef = 
 
-== 1. Introdução ==
+=Processamento DOI= 
+
 Este documento explica o que são e como se executam para a base SciELO os processamentos de DOI:
 * Parte 1: Registro de DOI (CrossRef Deposit). Gera arquivos XML e os envia a CrossRef.
 * Parte 2: Consulta do DOI (CrossRef Query). Consulta cada DOI registrado para sua apresentação no site.
@@ -14,6 +14,8 @@ Leia [[http://www.crossref.org/02publishers/doi-guidelines.pdf|DOI Guidelines]]
 Este processamento registra o DOI de artigos, geranado arquivos XML e os enviando a CrossRef. 
 
 Há dois modos de executá-lo:
+ * [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1A_pt|Sem o controle do orçamento]]: executa para todos os artigos ou para os artigos informados.
+ * [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1B_pt|Com o controle do orçamento]]: executa para todos os artigos ou para os artigos informados, mas dentro de um dado orçamento.
 
 {{{
 IMPORTANTE: Depois de executar em UM DOS MODOS, 
@@ -21,14 +23,7 @@ continue executando DO MESMO MODO
 para que o processamento seja confiável.
 }}}
 
- * Sem o controle do orçamento: executa para todos os artigos ou para os artigos informados.
- * Com o controle do orçamento: executa para todos os artigos ou para os artigos informados, mas dentro de um dado orçamento.
 
-{{{
-IMPORTANTE: Depois de executar em UM DOS MODOS, 
-continue executando DO MESMO MODO 
-para que o processamento seja confiável.
-}}}
 
 ==== Parte 2 - Consulta de DOI ==== 
 
@@ -40,7 +35,14 @@ Esta base indica se o registro de cada DOI foi executado com sucesso ou falha.
 Baseado na falha ou sucesso do registro de cada DOI, é gerada uma base doi que é consultada pelo site SciELO.
 Então se o doi foi registrado com sucesso será apresentado no site SciELO.
 
-== 2. PRE-REQUISITOS == 
+[[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt|Parte 2]]
+
+
+
+----
+
+
+== PRE-REQUISITOS == 
 
 {{{
  * servidor Linux
