@@ -7,14 +7,14 @@ Este documento explica o que são e como se executam para a base SciELO os proce
 {{{
  DOI = PREFIXO fornecido por CrossRef + PID do artigo
 }}} 
-Leia [[http://www.crossref.org/02publishers/doi-guidelines.pdf|DOI Guidelines]]
+Leia [[DOI Guidelines|http://www.crossref.org/02publishers/doi-guidelines.pdf]]
 
 ==== Parte 1 - Registro de DOI ==== 
 Este processamento registra o DOI de artigos, geranado arquivos XML e os enviando a CrossRef. 
 
 Há dois modos de executá-lo:
- * [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1A_pt|Sem o controle do orçamento]]: executa para todos os artigos ou para os artigos informados.
- * [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1B_pt|Com o controle do orçamento]]: executa para todos os artigos ou para os artigos informados, mas dentro de um dado orçamento.
+ * [[Sem o controle do orçamento|https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1A_pt]]: executa para todos os artigos ou para os artigos informados.
+ * [[Com o controle do orçamento|https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1B_pt]]: executa para todos os artigos ou para os artigos informados, mas dentro de um dado orçamento.
 
 {{{
 IMPORTANTE: Depois de executar em UM DOS MODOS, 
@@ -34,17 +34,17 @@ Esta base indica se o registro de cada DOI foi executado com sucesso ou falha.
 Baseado na falha ou sucesso do registro de cada DOI, é gerada uma base doi que é consultada pelo site SciELO.
 Então se o doi foi registrado com sucesso será apresentado no site SciELO.
 
-[[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt|Parte 2]]
+[[Parte 2|https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt]]
 
 
 
 ----
 ==Guias dos processamentos==
 * Parte 1:[[s]]
-** [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1A_pt|Registro sem o controle do orçamento]]
-** [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1B_pt|Registro com o controle do orçamento]]
+** [[Registro sem o controle do orçamento|https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1A_pt]]
+** [[Registro com o controle do orçamento|https://github.com/scieloorg/Web/wiki/ProcessingDOIPart1B_pt]]
 * Parte 2:
-** [[https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt|Consulta de DOI]]
+** [[Consulta de DOI|https://github.com/scieloorg/Web/wiki/ProcessingDOIPart2_pt]]
 
 
 ----
