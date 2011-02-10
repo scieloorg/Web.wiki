@@ -10,21 +10,29 @@
 
 # Acceder a: http://www.github.com/scieloorg/Web
 # Clicar en el buton //Download// ** "La última version sera bajada" **
-# Descomprimir el archivo en la carpeta /var/www/scielo
+# Descomprimir el archivo en la carpeta en una carpeta temporária
 
-La estructura creada bajo la carpeta /var/www/scielo es:
+La estructura creada bajo la carpeta temporária es:
 {{{
-bases/
-bases_modelo/
-bases-work/
-bases-work_modelo/
-cgi-bin/
-htdocs/
-logs/
-proc/
-serial/
-serial_modelo/ 
+scieloorg-Web-XXXXXXXX-XXXXXXXX/
+    bases/
+    bases_modelo/
+    bases-work/
+    bases-work_modelo/
+    cgi-bin/
+    htdocs/
+    logs/
+    proc/
+    serial/
+    serial_modelo/ 
 }}}
+
+Mover el contenído de la carpeta temporária para el derectório de la aplicación:
+
+{{{
+#>mv scieloorg-Web-XXXXXXXX-XXXXXXXX/* /var/www/scielo
+}}}
+
 == 2.4 - Añadir los paquetes de ISIS y WWWISIS en el directório de la aplicación ==
 En la carpeta /var/www/scielo/proc/cisis
 
