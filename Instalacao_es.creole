@@ -10,7 +10,7 @@
 
 # Acceder a: http://www.github.com/scieloorg/Web
 # Clicar en el buton //Download// ** "La última version sera bajada" **
-# Descomprimir el archivo en la carpeta en una carpeta temporária
+# Descomprimir el archivo en una carpeta temporária
 
 La estructura creada bajo la carpeta temporária es:
 {{{
