@@ -4,13 +4,13 @@ El directório base de los archivos para el procesamiento de los XML's de Google
 
 Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 
-1. Copiar el archivo de configuración.
+* Copiar el archivo de configuración.
 
 ```
     #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh
 ```
 
-1. Editar el archivo de configuración.
+* Editar el archivo de configuración.
 
 ``` 
     ##################
@@ -22,6 +22,6 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 ```
     export cisis_dir="/home/scielo/www/proc/cisis"
 
-1. jhj
+* jhj
 
 
