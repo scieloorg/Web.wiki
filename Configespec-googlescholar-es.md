@@ -6,7 +6,7 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 
 1. Copiar el archivo de configuración.
 
-``` #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh ```
+``` #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh
 
 2. Editar el archivo de configuración.
 
