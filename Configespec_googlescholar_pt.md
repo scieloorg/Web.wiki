@@ -2,22 +2,21 @@
 [[english|Configespec_googlescholar_en]] | [[español|Configespec_googlescholar_es]]
 ## Guia
 
-El directório base de los archivos para el procesamiento de los XML's de Google Scholar es **proc/scielo_gsc**
+O diretório raiz dos arquivo para processamento dos XML's do Google Scholar é **proc/scielo_gsc**
 
-Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
+Os passos a seguir são executados a partir do diretório proc/scielo_gsc.
 
-* Copiar el archivo de configuración.
+* Copiar o arquivo de configuração.
 
 ```
     #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh
 ```
-
-* Editar el archivo de configuración y cambiar los paths de las variables si necesario.
-
+* Editar o arquivo de configuração e trocar os paths das variáveis se necessário.
 ```
     #> vi shs/googleSchoolar_config.sh
 ```
 
+**Exemplo do arquivo de configuração**
 ``` 
     ##################
     # variáveis com caminho para bases de dados utilizadas no processmento.
@@ -28,7 +27,7 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
     export cisis_dir="/var/www/scielo/proc/cisis"
 ```
 
-* Ejecutar el script para generar los archivos XML que serán recolectador por Google.
+* Executar o script para gerar os arquivos XML que serão coletados pelo Google.
 
 ```
     #> cd shs/
@@ -36,10 +35,6 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 ```
 
 ## Notas
-* El resultado de ese procesamiento será generado en la carpete /var/www/scielo/proc/scielo_gsc/output/
-* Crear una rutina cron para ejecuta periodicamente el procesamiento.
-* publicar los archivo generados en la carpeta /var/www/scielo/proc/scielo_gsc/output en una dirección electronica. Ex: artigos.scielo.br, artigos.scielo.cl, artigos.scielo.org.ar
-
-
-
-
+* O resultado deste processamento será gerado no diretório /var/www/scielo/proc/scielo_gsc/output/
+* Criar uma rotina cron para executar periodicamente o processamento que gera os XML's.
+* Publicar os arquivos do diretório /var/www/scielo/proc/scielo_gsc/output em uma url. Ex: artigos.scielo.br, artigos.scielo.cl, artigos.scielo.org.ar
