@@ -19,8 +19,8 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
     export database_title="/home/scielo/www/bases/title/title"
     export database_article="/home/scielo/www/bases/artigo/artigo"
     export database_issue="/home/scielo/www/bases/issue/issue"
-```
     export cisis_dir="/home/scielo/www/proc/cisis"
+```
 
 * jhj
 
