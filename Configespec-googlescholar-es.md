@@ -21,7 +21,7 @@ j
     export database_article="/home/scielo/www/bases/artigo/artigo"
     export database_issue="/home/scielo/www/bases/issue/issue"
     export cisis_dir="/home/scielo/www/proc/cisis"
-```
+
 
 
 3. jhj
