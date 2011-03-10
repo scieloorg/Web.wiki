@@ -1,4 +1,5 @@
 = Instalación y Configuración =
+[[português|Instalacao_pt]] | [[english|Instalacao_en]]
 = 1 - Definiciones de Prerrequisitos =
 [[ver|prerequisitos_es]]
 = 2 - Preparación del ambiente y instalación =
