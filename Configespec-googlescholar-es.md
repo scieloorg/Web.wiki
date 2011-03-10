@@ -9,13 +9,14 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 ``` #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh ```
 2. Editar el archivo de configuración.
 
-```##################
-# variáveis com caminho para bases de dados utilizadas no processmento.
-##################
-export database_title="/home/scielo/www/bases/title/title"
-export database_article="/home/scielo/www/bases/artigo/artigo"
-export database_issue="/home/scielo/www/bases/issue/issue"
-export cisis_dir="/home/scielo/www/proc/cisis"```
+``` ##################
+    # variáveis com caminho para bases de dados utilizadas no processmento.
+    ##################
+    export database_title="/home/scielo/www/bases/title/title"
+    export database_article="/home/scielo/www/bases/artigo/artigo"
+    export database_issue="/home/scielo/www/bases/issue/issue"
+    export cisis_dir="/home/scielo/www/proc/cisis"
+```
 
 
 3. 
