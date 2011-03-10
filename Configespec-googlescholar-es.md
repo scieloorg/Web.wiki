@@ -12,6 +12,10 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 
 * Editar el archivo de configuración.
 
+```
+    #> vi shs/googleSchoolar_config.sh
+```
+
 ``` 
     ##################
     # variáveis com caminho para bases de dados utilizadas no processmento.
