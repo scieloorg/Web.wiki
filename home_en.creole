@@ -27,3 +27,5 @@ Requirements installation guide. [[ver|prerequisitos_en]]
 ===Install
 
 SciELO Web Installation guide. [[ver|instalacao_en]]
+
+Configuraciones Especiales (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver|configespec_en]]
