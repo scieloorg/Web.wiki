@@ -1,5 +1,5 @@
 = Prérequisitos
-[[english|home_en]] | [[português|home_pt]]
+[[english|prerequisitos_en]] | [[português|prerequisitos_pt]]
 == Servidor Linux
 * Una distribución nueva de Linux.  [[CentOS|prerequisitos_centos_en]] | [[Fedora|prerequisitos_fedora_en]] | [[Ubuntu|prerequisitos_ubuntu_en]]
 * PHP 5.2.X
