@@ -21,3 +21,5 @@ El éxito en el desarrollo de la red SciELO de revistas científicas de América
 Manual de instalación de los prerequisitos del aplicativo. [[ver|prerequisitos_es]]
 ===Instalación
 Manual de instalación del aplicativo. [[ver|instalacao_es]]
+
+Configuraciones Especiales. [[ver|configespec_es]]
