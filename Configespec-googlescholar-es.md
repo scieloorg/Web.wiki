@@ -10,7 +10,7 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
     #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh
 ```
 
-2. Editar el archivo de configuración.
+1. Editar el archivo de configuración.
 
 ``` 
     ##################
@@ -22,8 +22,6 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 ```
     export cisis_dir="/home/scielo/www/proc/cisis"
 
-
-
-3. jhj
+1. jhj
 
 
