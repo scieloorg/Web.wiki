@@ -34,9 +34,9 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 ```
 
 ## Notas
-* El resultado de ese procesamiento será generado en la carpete /var/www/scielo/proc/output/
+* El resultado de ese procesamiento será generado en la carpete /var/www/scielo/proc/scielo_gsc/output/
 * Crear una rutina cron para ejecuta periodicamente el procesamiento.
-* publicar los archivo generados en la carpeta /var/www/scielo/proc/output en una dirección electronica. Ex: artigos.scielo.br, artigos.scielo.cl, artigos.scielo.org.ar
+* publicar los archivo generados en la carpeta /var/www/scielo/proc/scielo_gsc/output en una dirección electronica. Ex: artigos.scielo.br, artigos.scielo.cl, artigos.scielo.org.ar
 
 
 
