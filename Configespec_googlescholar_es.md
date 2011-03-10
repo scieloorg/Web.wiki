@@ -10,7 +10,7 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
     #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh
 ```
 
-* Editar el archivo de configuración.
+* Editar el archivo de configuración y cambiar los paths de las variables si necesario.
 
 ```
     #> vi shs/googleSchoolar_config.sh
@@ -20,12 +20,25 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
     ##################
     # variáveis com caminho para bases de dados utilizadas no processmento.
     ##################
-    export database_title="/home/scielo/www/bases/title/title"
-    export database_article="/home/scielo/www/bases/artigo/artigo"
-    export database_issue="/home/scielo/www/bases/issue/issue"
-    export cisis_dir="/home/scielo/www/proc/cisis"
+    export database_title="/var/www/scielo/bases/title/title"
+    export database_article="/var/www/scielo/bases/artigo/artigo"
+    export database_issue="/var/www/scielo/bases/issue/issue"
+    export cisis_dir="/var/www/scielo/proc/cisis"
 ```
 
-* jhj
+* Ejecutar el script para generar los archivos XML que serán recolectador por Google.
+
+```
+    #> cd shs/
+    #> ./googleSchoolar_run.sh
+```
+
+## Notas
+* El resultado de ese procesamiento será generado en la carpete /var/www/scielo/proc/output/
+* Crear una rutina cron para ejecuta periodicamente el procesamiento.
+* publicar los archivo generados en la carpeta /var/www/scielo/proc/output en una dirección electronica. Ex: artigos.scielo.br, artigos.scielo.cl, artigos.scielo.org.ar
+
+
+
 
 
