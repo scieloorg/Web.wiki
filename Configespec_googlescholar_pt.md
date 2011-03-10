@@ -11,7 +11,9 @@ Os passos a seguir são executados a partir do diretório proc/scielo_gsc.
 ```
     #> cp shs\googleSchoolar_config.sh.template shs\googleSchoolar_config.sh
 ```
+
 * Editar o arquivo de configuração e trocar os paths das variáveis se necessário.
+
 ```
     #> vi shs/googleSchoolar_config.sh
 ```
