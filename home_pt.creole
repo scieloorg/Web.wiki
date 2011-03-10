@@ -27,4 +27,4 @@ Manual de instalação dos pré-requisitos do aplicativo. [[ver|prerequisitos_pt
 
 Manual de instalação do aplicativo. [[ver|instalacao_pt]]
 
-Configurações Especiais (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver|configespec_es]]
+Configurações Especiais (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver|configespec_pt]]
