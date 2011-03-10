@@ -10,7 +10,8 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 
 2. Editar el archivo de configuración.
 
-``` ##################
+``` 
+    ##################
     # variáveis com caminho para bases de dados utilizadas no processmento.
     ##################
     export database_title="/home/scielo/www/bases/title/title"
@@ -20,6 +21,6 @@ Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
 ```
 
 
-3. 
+3. jhj
 
 
