@@ -1,5 +1,7 @@
 # Configurando XML's para Google Scholar
 
+[[english|Configespec_googlescholar_en]] | [[português|Configespec_googlescholar_pt]]
+
 El directório base de los archivos para el procesamiento de los XML's de Google Scholar es **proc/scielo_gsc**
 
 Los pasos a seguir son ejecutados desde la carpeta proc/scielo_gsc.
