@@ -11,7 +11,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 ```
 
 * Editar el archivo de configuración y cambiar los siguintes parametros.
- * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
+* * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
 ``` 
     [SITE_INFO]
     APP_NAME=scielo 
@@ -36,6 +36,5 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 
 ```
     <img src="http://scielo-log.bireme.br/scielolog/updateLog02.php?app=scielo&amp;page=sci_home&amp;lang=en&amp;norm=iso&amp;doctopic=&amp;doctype=&amp;tlng=" border="0" height="1" width="1">
-
- * Tener en cuenta que el parametro app sea el mismo de parametro "APP_NAME" configurado en el archivo scielo.def.pgp
 ```
+ * Tener en cuenta que el parametro app sea el mismo de parametro "APP_NAME" configurado en el archivo scielo.def.pgp
