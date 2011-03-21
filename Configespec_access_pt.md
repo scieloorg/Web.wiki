@@ -1,18 +1,18 @@
-# Configurando Estadísticas de Accesos (Traduzir)
+# Configurando Estatísticas de Acessos
 [[english|Configespec_access_en]] | [[español|Configespec_access_es]]
 ## Guia
 
-Los pasos seguintes son ejecutados a partir del directório htdocs.
+Os passos seguintes são executados a partir do diretório htdocs.
 
-* Editar el archivo de configuración de SciELO.
+* Editar o arquivo de configuração da SciELO.
 
 ```
     #> vi scielo.def.php
 ```
 
-* Editar el archivo de configuración y cambiar los siguintes parametros.
-  * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
-  * Cambiar "SCRIPT_TOP_TEN" y "SCRIPT_ARTICLES_PER_MONTH" sustituindo app=scielo por app= al mismo contenido de APP_NAME.
+* Ajustar os seguintes parâmetros.
+  * Solicitar a equipe SciELO o conteudo que deverá ser incluido no parâmetro "APP_NAME".
+  * Ajustar os parâmetros "SCRIPT_TOP_TEN" y "SCRIPT_ARTICLES_PER_MONTH" substituindo app=scielo por app= o mesmo conteúdo de "APP_NAME".
 
 ``` 
     [SITE_INFO]
@@ -33,11 +33,11 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 ```
 ## Notas
 
- * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
- * Para ver si la configuración fue hecha con succeso mirar el codigo fuente de cualquier página del sitio SciELO. Localizar la linea: 
+ * Solicitar a equipe SciELO o conteúdo que deverá ser incluído no parâmetro "APP_NAME".
+ * Para ver se a configuração foi feita com sucesso, olhar o código fonte de qualquer página do site ScIELO e localizar a linha: 
 
 ```
     <img src="http://scielo-log.bireme.br/scielolog/updateLog02.php?app=scielo&amp;page=sci_home&amp;lang=en&amp;norm=iso&amp;doctopic=&amp;doctype=&amp;tlng=" border="0" height="1" width="1">
 ```
 
- * Tener en cuenta que el parametro app sea el mismo del parametro "APP_NAME" configurado en el archivo scielo.def.php
+ * Ter em conta que o valor parametro app da url acima deve ser o mesmo que o parâmetro "APP_NAME configurado no arquivo scielo.def.php
