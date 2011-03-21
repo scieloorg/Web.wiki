@@ -1,4 +1,4 @@
-# Configurando Estadísticas de Accesos (Traduzir)
+# Configurando Estadísticas de Accesos (Traduzir p/ inglês)
 [[português|Configespec_access_pt]] | [[español|Configespec_access_es]]
 ## Guia
 
