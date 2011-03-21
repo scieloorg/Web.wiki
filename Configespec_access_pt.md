@@ -1,4 +1,4 @@
-# Configurando Estadísticas de Accesos
+# Configurando Estadísticas de Accesos (Traduzir)
 [[english|Configespec_access_en]] | [[español|Configespec_access_es]]
 ## Guia
 
