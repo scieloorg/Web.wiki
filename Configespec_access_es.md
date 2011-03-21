@@ -12,6 +12,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 
 * Editar el archivo de configuración y cambiar los siguintes parametros.
   * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
+  * Cambiar "SCRIPT_TOP_TEN" y "SCRIPT_ARTICLES_PER_MONTH" sustituindo app=scielo por app= al mismo contenido de APP_NAME.
 
 ``` 
     [SITE_INFO]
