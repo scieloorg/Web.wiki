@@ -11,7 +11,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 ```
 
 * Editar el archivo de configuración y cambiar los siguintes parametros.
-** Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
+ * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
 ``` 
     [SITE_INFO]
     APP_NAME=scielo 
