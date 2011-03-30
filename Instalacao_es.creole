@@ -34,7 +34,7 @@ Mover el contenído de la carpeta temporária para el derectório de la aplicaci
 #>mv scieloorg-Web-XXXXXXXX-XXXXXXXX/* /var/www/scielo
 }}}
 
-== 2.4 - Añadir los paquetes de ISIS y WWWISIS en el directório de la aplicación ==
+== 2.3 - Añadir los paquetes de ISIS y WWWISIS en el directório de la aplicación ==
 En la carpeta /var/www/scielo/proc/cisis
 
 Bajar el paquete CISIS del sitio de [[productos|http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1]] de BIREME. La versión recomendada es del LINDG4.
@@ -73,7 +73,7 @@ Copyright (c)BIREME/PAHO 2008. [!http://bvsmodelo.bvsalud.org/php/level.php?lang
 WXIS release date: Sep 24 2008
 }}}
 
-== 2.5 - Configuración inicial del archivo /var/www/scielo/htdocs/scielo.def.php ==
+== 2.4 - Configuración inicial del archivo /var/www/scielo/htdocs/scielo.def.php ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar muchos parámetros.
 
@@ -123,7 +123,7 @@ PATH_OAI=/var/www/scielo/htdocs/oai/
 PATH_PROC=/var/www/scielo/proc/
 }}}
 
-== 2.6 - Configurar el archivo /var/www/scielo/htdocs/iah/iah.def ==
+== 2.5 - Configurar el archivo /var/www/scielo/htdocs/iah/iah.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar muchos parámetros.
 
@@ -161,7 +161,7 @@ LOG_DATABASE=/var/www/scielo/bases/logdia/iahlog
 **El contenido de “MANAGER E-MAIL” deberá ser cambiado por el email del administrador del nuevo sitio SciELO.**
 **La carpeta configurada en el parámetro LOG_DATABASE deberá tener permisos de escrita para el usuario apache o nobody.**
 
-== 2.7 - Configurar el archivo /var/www/scielo/htdocs/iah/article.def ==
+== 2.6 - Configurar el archivo /var/www/scielo/htdocs/iah/article.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar varios parámetros.
 
@@ -199,7 +199,7 @@ VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 
 **Eses parámetros configuran el archivo cgi-bin/iah-styles/place-generico.pft**
 
-== 2.9 - Configurar el archivo /var/www/scielo/htdocs/iah/title.def ==
+== 2.7 - Configurar el archivo /var/www/scielo/htdocs/iah/title.def ==
 
 Este es un tema que requiere mayor atención, puesto que hay que configurar muchos parámetros.
 
