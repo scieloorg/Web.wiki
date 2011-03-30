@@ -1,4 +1,3 @@
-
 [[Processamento DOI|https://github.com/scieloorg/Web/wiki/ProcessingDOI_pt]] 
 
 
@@ -35,7 +34,7 @@ Sendo:
 ||VALOR_INSTITUTION||	Nome da instituição responsável por fazer o registro de DOI no CrossRef. Ex.: SciELO Brasil ||
 ||VALOR_PREFIX||	Prefixo que compõe o DOI, fornecido por CrossRef. ||
 ||VALOR_EMAIL||	Conta de correio eletrônico criado exclusivamente para receber respostas ao processamento de DOI  no CrossRef||
-||VALOR_SCIELO_SITE||	Endereço do site que fornece os dados a CrossRef||
+||VALOR_SCIELO_SITE||	Endereço do site que fornece os dados a CrossRef. Ex.: www.scielo.br||
 
 ===2. Quando executar===
 Este processo deve ser executado depois de ter sido processado GeraPadrao.bat, ou seja, sempre que há novos registros na base de artigos. MAS JAMAIS PROCESSAR ENQUANTO ESTÁ PROCESSANDO GeraPadrao.bat.
