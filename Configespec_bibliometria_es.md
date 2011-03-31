@@ -32,3 +32,5 @@ SCRIPT_LOG_RUN=scielo-log.bireme.br/scielolog/scielolog03B2.php
 SCRIPT_TOP_TEN="http://scielo-log.bireme.br/scielolog/ofigraph20.php?app=scielo"
 SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.bireme.br/scielolog/ofigraph21.php?app=scielo"
 ```
+
+## Probando la configuración
