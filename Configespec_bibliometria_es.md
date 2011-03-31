@@ -17,8 +17,16 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 APP_NAME=scielo
 ```
 
-  * Cambiar el parametro "app=scielo" para app=\<mismo que APP_NAME\>
-  * Cambiar el contenido de los parametros abajo denjandolos como el ejempo.
+* Garantizar que el domínio del servidore de Bibliometria esta correcto. 
+
+```
+[SCIELO]
+STAT_SERVER_CITATION=http://statbiblio.scielo.org/
+STAT_SERVER_COAUTH=http://statbiblio.scielo.org/
+```
+
+* Cambiar el parametro "app=scielo" para app=\<mismo que APP_NAME\>
+* Cambiar el contenido de los parametros abajo denjandolos como el ejempo.
 
 ``` 
 [LOG]
