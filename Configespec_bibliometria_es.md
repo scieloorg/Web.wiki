@@ -17,8 +17,10 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 [SITE_INFO]
 APP_NAME=scielo
 ```
+
   * Cambiar el parametro "app=scielo" para app=<mismo que APP_NAME>
   * Cambiar el contenido de los parametros abajo denjandolos como el ejempo.
+
 ``` 
 [LOG]
 ENABLE_STATISTICS_LINK=1
