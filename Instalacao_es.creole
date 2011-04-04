@@ -7,7 +7,7 @@
 {{{
 #>mkdir -f /var/www/scielo
 }}}
-== 2.2 - Instalando através del GitHub ==
+== 2.2 - Instalando a través del GitHub ==
 
 # Acceder a: http://www.github.com/scieloorg/Web
 # Clicar en el buton //Download// ** "La última version sera bajada" **
