@@ -1,6 +1,8 @@
 # Actualización del SciELO Web
 
-1. Bajar el paquete de la última versión disponible en una carpeta temporária.
+## Guia de actualización
+
+### Bajar el paquete de la última versión disponible en una carpeta temporária.
 
 **Lista de Paquetes** "Todos siguén la última versión del paquete padrón"
 
@@ -24,7 +26,8 @@
 #> cd /tmp
 #> wget https://github.com/scieloorg/Web/tarball/master --no-check-certificate
 ```
-1. Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
+
+### Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
 
 ```
 #> tar xvfzp scieloorg-Web-v5.14-12-gd37aad4.tar.gz
@@ -46,35 +49,37 @@ scieloorg-Web-XXXXXXXX-XXXXXXXX/
     serial_modelo/ 
 ```
 
-Comprimir solamente las carpetas necesarias para la actualización
+### Comprimir solamente las carpetas necesarias para la actualización
 
 ```
 #> tar cvfzp scielo_tmp.tgz htdocs/ cgi-bin/ proc/
 ```
 
-Acceder la carpeta del sitio SciELO.
+### Acceder la carpeta del sitio SciELO.
 
 ```
 #> cd /var/www/scielo
 ```
 
-Mover el archivo tgz generado para la carpeta del sitio SciELO.
+### Mover el archivo tgz generado para la carpeta del sitio SciELO.
 
 ```
 #> mv /tmp/scielo_tmp.tgz .
 ```
 
-descomprimir el archivo
+### Descomprimir el archivo
 
 ```
 #> tar xvfzp scielo_tmp.tgz
 ```
 
-bojar el archivo tgz
+### bojar el archivo tgz
 
 ```
 #> rm scielo_tmp.tgz
 ```
 
-mirar el archivo versionOverview.txt para sabe si es necesario hacer nuevas configuraciones para la versión instalada accediendo la dirección electronica del sitio SciELO: http://www.scielo.br/versionOverview.txt
+## Notas
+
+Mirar el archivo versionOverview.txt para sabe si es necesario hacer nuevas configuraciones para la versión instalada accediendo la dirección electronica del sitio SciELO: http://www.scielo.br/versionOverview.txt
 
