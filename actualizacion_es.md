@@ -1,6 +1,6 @@
 # Actualización del SciELO Web
 
-1. Bajar el paquete de la última versión disponible.
+1. Bajar el paquete de la última versión disponible en una carpeta temporária.
 
 **Lista de Paquetes** "Todos siguén la última versión del paquete padrón"
 
@@ -18,10 +18,10 @@
     <tr><th>SciELO Africa do Sul</th><td>scielo_sza</td></tr>
 </table>
 
-**Cambiar el el comando abajo la palavra "master" por el code correspondente a colección SciELO**
+**Cambiar en el comando abajo la palavra "master" por el code correspondente a colección SciELO**
 
 ```
-
-#> wget https://github.com/scieloorg/Web/tarball/master
-
+#> wget https://github.com/scieloorg/Web/tarball/master --no-check-certificate
 ```
+
+2. Descomprimir el archivo que se llamará:
