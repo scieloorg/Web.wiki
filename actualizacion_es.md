@@ -20,7 +20,7 @@
     <tr><th>SciELO Africa do Sul</th><td>scielo_sza</td></tr>
 </table>
 
-**Cambiar en el comando abajo la palavra "master" por el code correspondente a colección SciELO**
+**Cambiar en el comando abajo la palavra "master" por el code correspondiente a la colección SciELO**
 
 ```
 #> cd /tmp
