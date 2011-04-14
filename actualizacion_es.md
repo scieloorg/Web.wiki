@@ -75,3 +75,6 @@ bojar el archivo tgz
 ```
 #> rm scielo_tmp.tgz
 ```
+
+mirar el archivo versionOverview.txt para sabe si es necesario hacer nuevas configuraciones para la versión instalada accediendo la dirección electronica del sitio SciELO: http://www.scielo.br/versionOverview.txt
+
