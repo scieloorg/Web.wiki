@@ -18,8 +18,10 @@
     <tr><th>SciELO Africa do Sul</th><td>scielo_sza</td></tr>
 </table>
 
+**Cambiar el el comando abajo la palavra "master" por el code correspondente a colección SciELO**
+
 ```
 
-#> wget https://github.com/scieloorg/Web/tarball/**scielo_cec**
+#> wget https://github.com/scieloorg/Web/tarball/master
 
 ```
