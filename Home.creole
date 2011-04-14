@@ -30,4 +30,4 @@ Configuraciones Especiales (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver
 
 ===Actualización
 
-Manual de actualización del aplicativo. [[ver|actualización_es]]
+Manual de actualización del aplicativo. [[ver|actualizacion_es]]
