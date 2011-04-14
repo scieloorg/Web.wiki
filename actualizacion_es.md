@@ -23,11 +23,24 @@
 ```
 #> wget https://github.com/scieloorg/Web/tarball/master --no-check-certificate
 ```
-2. Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
+1. Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
 
 ```
 #> tar xvfzp scieloorg-Web-v5.14-12-gd37aad4.tar.gz
 ```
 
+La estructura de carpetas creada es:
 
-
+```
+scieloorg-Web-XXXXXXXX-XXXXXXXX/
+    bases/
+    bases_modelo/
+    bases-work/
+    bases-work_modelo/
+    cgi-bin/
+    htdocs/
+    logs/
+    proc/
+    serial/
+    serial_modelo/ 
+```
