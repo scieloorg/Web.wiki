@@ -17,3 +17,8 @@
     <tr><th>SciELO Brasil</th><td>scielo_scl</td></tr>
     <tr><th>SciELO Africa do Sul</th><td>scielo_sza</td></tr>
 </table>
+
+'''
+wget https://github.com/scieloorg/Web/tarball/**scielo_cec**
+
+'''
