@@ -21,6 +21,7 @@
 **Cambiar en el comando abajo la palavra "master" por el code correspondente a colección SciELO**
 
 ```
+#> cd /tmp
 #> wget https://github.com/scieloorg/Web/tarball/master --no-check-certificate
 ```
 1. Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
@@ -43,4 +44,28 @@ scieloorg-Web-XXXXXXXX-XXXXXXXX/
     proc/
     serial/
     serial_modelo/ 
+```
+
+Comprimir solamente las carpetas necesarias para la actualización
+
+```
+#> tar cvfzp scielo_tmp.tgz htdocs/ cgi-bin/ proc/
+```
+
+Acceder la carpeta del sitio SciELO.
+
+```
+#> cd /var/www/scielo
+```
+
+Mover el archivo tgz generado para la carpeta del sitio SciELO.
+
+```
+#> mv /tmp/scielo_tmp.tgz .
+```
+
+descomprimir el archivo
+
+```
+#> tar xvfzp scielo_tmp.tgz
 ```
