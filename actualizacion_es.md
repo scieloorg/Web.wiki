@@ -69,3 +69,9 @@ descomprimir el archivo
 ```
 #> tar xvfzp scielo_tmp.tgz
 ```
+
+bojar el archivo tgz
+
+```
+#> rm scielo_tmp.tgz
+```
