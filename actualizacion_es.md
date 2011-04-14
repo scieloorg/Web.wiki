@@ -23,5 +23,11 @@
 ```
 #> wget https://github.com/scieloorg/Web/tarball/master --no-check-certificate
 ```
+2. Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
 
-2. Descomprimir el archivo que se llamará:
+```
+#> tar xvfzp scieloorg-Web-v5.14-12-gd37aad4.tar.gz
+```
+
+
+
