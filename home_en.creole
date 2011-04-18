@@ -22,10 +22,15 @@ The successful development of the proposed SciELO network of Latin America and C
 
 ===Requirements
 
-Requirements installation guide. [[ver|prerequisitos_en]]
+Requirements installation guide. [[read|prerequisitos_en]]
 
 ===Install
 
-SciELO Web Installation guide. [[ver|instalacao_en]]
+SciELO Web Installation guide. [[read|instalacao_en]]
 
-Special Configs (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver|configespec_en]]
+Special Configs (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[read|configespec_en]]
+
+
+===Update
+
+Update Guide from SciELO Web Site. [[read|actualizacion_en]]
