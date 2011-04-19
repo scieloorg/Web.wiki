@@ -1,5 +1,5 @@
 # Atualização do SciELO Web
-
+[[english|actualizacion_en]] | [[español|actualizacion_es]]
 ## Guia de atualização
 
 ### Fazer download do pacote da última versão disponível em um diretório temporário
