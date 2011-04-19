@@ -10,7 +10,7 @@
     <tr><th>Paquete</th><th>Code</th></tr>
     <tr><th>SciELO Padrón</th><td>master</td></tr>
     <tr><th>SciELO Argentina</th><td>scielo_arg</td></tr>
-    <tr><th>SciELO Chile</th><td>scielo_clr</td></tr>
+    <tr><th>SciELO Chile</th><td>scielo_cl</td></tr>
     <tr><th>SciELO Colombia</th><td>scielo_col</td></tr>
     <tr><th>SciELO Costa Rica</th><td>scielo_cri</td></tr>
     <tr><th>SciELO Cuba</th><td>scielo_cub</td></tr>
