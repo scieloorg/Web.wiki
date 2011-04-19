@@ -1,5 +1,5 @@
 # Actualización del SciELO Web
-
+[[english|actualizacion_en]] | [[português|actualizacion_pt]]
 ## Guia de actualización
 
 ### Bajar el paquete de la última versión disponible en una carpeta temporária.
