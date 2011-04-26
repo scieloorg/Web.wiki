@@ -13,7 +13,7 @@
 * Copiar el archivo de configuración de la cuenta de FTP
 
 ``` 
-#> cp transf/Envia2MedlineLogOn-exemplo.txt transf/Envia2MedlineLogOn.txt
+#> cp transf/Envia2MedlineLogOn-exemplo.txt transf/Envia2MedlinePadrao.txt
 ```
 
 * Editar el archivo de configuración de la cuenta de FTP
