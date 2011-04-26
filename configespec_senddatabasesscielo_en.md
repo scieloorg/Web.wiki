@@ -1,6 +1,7 @@
 # Send Database to SciELO
 [[español|configespec_senddatabasesscielo_es]] | [[português|configespec_senddatabasesscielo_pt]]
-## Guia
+
+## Guide
 
 ***On the processing server***
 
