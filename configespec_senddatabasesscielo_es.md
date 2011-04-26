@@ -47,4 +47,4 @@ user scielo.code clave de accesos
 ## Notas
 
 * Solicitar al equipo SciELO el "code" y clave de acceso para la cuenta FTP.
-* Configura run crontab para ejecutar el procedimiento periodicamente. (Semanualmente)
+* Configura un ***cron*** para ejecutar el procedimiento periodicamente. (Semanualmente)
