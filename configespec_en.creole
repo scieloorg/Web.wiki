@@ -7,6 +7,7 @@
 * [[Crossref DOI|configespec_crossrefdoi_en]]
 * [[DOAJ|configespec_doaj_en]]
 * [[SCIMAGO|configespec_scimago_en]]
+* [[Send databases to SciELO|configespec_senddatabasesscielo_en]]
 == Local Web Site
 * [[Envio de Bases|configespec_senddatabases_en]]
 * [[Envio de PDF y Imagenes|configespec_sendpdfimg_en]]
