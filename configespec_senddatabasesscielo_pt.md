@@ -1,5 +1,5 @@
 # Envio de bases para SciELO
-
+[[english|configespec_senddatabasesscielo_en]] | [[español|configespec_senddatabasesscielo_es]]
 ## Guia
 
 ***No servidor de processamentos***
