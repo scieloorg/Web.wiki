@@ -38,6 +38,13 @@ open ftp.scielo.br
 user scielo.code clave de accesos
 ```
 
+## Ejecutar
+
+``` 
+#>./Envia2MedlinePadrao.bat 
+```
+
 ## Notas
 
 * Solicitar al equipo SciELO el "code" y clave de acceso para la cuenta FTP.
+* Configura run crontab para ejecutar el procedimiento periodicamente. (Semanualmente)
