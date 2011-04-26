@@ -1,5 +1,7 @@
 # Envio de bases para SciELO
 
+## Guia
+
 ***En el servidor de processamiento***
 
 * Acceder a la carpeta de procesamiento
@@ -18,8 +20,18 @@
 
 de
 
-``` #> vi transf/Envia2MedlineLogOn.txt ```
+``` 
+open ftp.scielo.br
+user user_id user_passwd
+```
 
 para
 
-``` #> vi transf/Envia2MedlineLogOn.txt ```
+``` 
+open ftp.scielo.br
+user scielo.code clave de accesos
+```
+
+## Notas
+
+* Solicitar al equipo SciELO el "code" y clave de acceso para la cuenta FTP.
