@@ -144,6 +144,6 @@ max_file_size=4000000
 
 ## Notas
 
-* Al final de procesamento los XML's particionados en archivos de 4Mb estarán en la carpeta /var/www/scielo/proc/scielo_doaj/output/doaj/file_##.xml
+* Al final de procesamento los XML's particionados en archivos de 4Mb estarán en la carpeta /var/www/scielo/proc/scielo_doaj/output/doaj/file__##.xml
 * Enviar los archivos para la persona que hará en envío de los XML's atraves de portal del DOAJ.
 * Poner ***cron*** el script doaj_run.sh para ejecutar periodicamente.
