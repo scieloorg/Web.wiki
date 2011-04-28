@@ -37,6 +37,10 @@ Para realizar el envío de los XML's, la colección SciELO deberá crear una cue
   <th>Virtual Environment</th>
   <td>http://pypi.python.org/pypi/virtualenv</td>
 </tr>
+<tr>
+  <th>Libreria lxml</th>
+  <td>http://pypi.python.org/simple/lxml</td>
+</tr>
 </table>
 
 ### Instalando los pré-requisitos
@@ -92,5 +96,10 @@ el prompt quedará como:
 (scielo-env)#>
 ```
 
+***Instalando libreria lxml en el ambiente virtual***
+
+```
+(scielo-env)#> easy_install lxml
+```
 
 ## Notas
