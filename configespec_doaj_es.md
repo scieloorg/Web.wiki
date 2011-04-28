@@ -39,6 +39,38 @@ Para realizar el envío de los XML's, la colección SciELO deberá crear una cue
 </tr>
 </table>
 
+### Instalando los pré-requisitos
+
+La instalación considera la utilización de la distribuición de Linux (CentOS)
+
+***Python 2.6***
+
+No existe un paquete nativo del Python 2.6 en el CentOS. Para instalalo es necesario utilizar un repositorio EPEL.
+
+Obs.: La instalación fue hecha y probada en el CentOS 5.5
+
+```
+#> cd /usr/src
+#> wget http://dl.iuscommunity.org/pub/ius/stable/Redhat/5/x86_64/epel-release-1-1.ius.el5.noarch.rpm
+#> wget http://dl.iuscommunity.org/pub/ius/stable/Redhat/5/x86_64/ius-release-1.0-6.ius.el5.noarch.rpm
+#> yum localinstall epel-release-1-1.ius.el5.noarch.rpm ius-release-1.0-6.ius.el5.noarch.rpm --nogpgcheck
+#> yum clean all
+#> yum install python26 rpm -ql python26 | grep '/usr/bin' 
+```
+
+***System Python Library***
+
+```
+#> cd /tmp
+#> wget http://python-distribute.org/distribute_setup.py
+#> python distribute_setup.py
+```
+
+***Virtual Environment***
+
+```
+#> easy_install virtualenv
+```
 
 ## Guia
 
