@@ -1,5 +1,5 @@
 =Configurações Especiais
-[[english|Configespec_en]] | [[español|Configespec_es]]
+[[english|configespec_en]] | [[español|configespec_es]]
 == Processamento
 * [[Bibliometria|configespec_bibliometria_pt]]
 * [[Estadísticas de Accesos|configespec_access_pt]]
