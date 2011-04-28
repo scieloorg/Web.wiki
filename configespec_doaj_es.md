@@ -1,6 +1,44 @@
 # Configurando DOAJ
 
-[[português|configespec_doaj_pt]] | [[español|configespec_doaj_es]]
+[[português|configespec_doaj_pt]] | [[english|configespec_doaj_en]]
+
+## Objetivo
+
+El procesamiento de generación de XML's para envío de metadatos para el DOAJ tiene como objetivo generar archivos XML válidos por la DTD del DOAJ con el metadado de los artículos incluyedos en la base de datos. 
+
+Sin embargo el envío de los archivos XML debe ser hecho manualmente, considerando que el DOAJ no dispone de un servício automático de envío de metadados.
+
+Para realizar el envío de los XML's, la colección SciELO deberá crear una cuenta de publisher en el sítio del DOAJ. Chequearse manualmente al sitio con la cuenta y utilizar el servício de envio de archivos XML.
+
+## Prerequisitos
+
+<table>
+<tr>
+  <th>software</th>
+  <th>product URL</th>
+</tr>
+<tr>
+  <th>Python 2.5 or 2.6</th>
+  <td>http://www.python.org/</td>
+</tr>
+<tr>
+  <th>python2.x-dev 2.5 or 2.6</th>
+  <td>http://www.python.org/</td>
+</tr>
+<tr>
+  <th>GNU compiler and tools</th>
+  <td>http://www.python.org/</td>
+</tr>
+<tr>
+  <th>System Python Library</th>
+  <td>http://pypi.python.org/pypi/distribute</td>
+</tr>
+<tr>
+  <th>Virtual Environment</th>
+  <td>http://pypi.python.org/pypi/virtualenv</td>
+</tr>
+</table>
+
 
 ## Guia
 
