@@ -100,6 +100,38 @@ el prompt quedará como:
 
 ```
 (scielo-env)#> easy_install lxml
+(scielo-env)#> deactivate
 ```
+
+el prompt volverá para:
+
+```
+#>
+```
+
+### Configurando el procesamento
+
+```
+#> cd /var/www/scielo/proc/scielo_doaj/py
+#> vi doaj_config.py
+```
+
+***el archivo doaj_config.py***
+
+```
+# coding: utf-8
+##################
+# variáveis com caminho para bases de dados utilizadas no processmento.
+##################
+database_title="/var/www/scielo/bases/title/title"
+database_article="/var/www/scielo/bases/artigo/artigo"
+database_issue="/var/www/scielo/bases/issue/issue"
+proc_path="/var/www/scielo/proc"
+cisis="/var/www/scielo/proc/cisis"
+scielo_env="/var/www/scielo/scielo-env"
+doi_prefix="XX.XXXX"
+max_file_size=4000000
+```
+
 
 ## Notas
