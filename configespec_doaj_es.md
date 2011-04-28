@@ -136,4 +136,14 @@ max_file_size=4000000
 * Editar los paths si necesario
 * indicar el prefijo DOI de su colección. Si no lo tienes dejar el parâmetro sin contenido bojando el ("XX.XXXX").
 
+### Ejecutando el Procesamento
+
+```
+#> doaj_run.sh
+```
+
 ## Notas
+
+* Al final de procesamento los XML's particionados en archivos de 4Mb estarán en la carpeta /var/www/scielo/proc/scielo_doaj/output/doaj/file_##.xml
+* Enviar los archivos para la persona que hará en envío de los XML's atraves de portal del DOAJ.
+* Poner ***cron*** el script doaj_run.sh para ejecutar periodicamente.
