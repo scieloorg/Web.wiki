@@ -74,4 +74,23 @@ Obs.: La instalación fue hecha y probada en el CentOS 5.5
 
 ## Guia
 
+### Crear el ambiente virtual python para SciELO
+
+```
+#> cd /var/www/scielo
+#> virtualenv --python=/usr/bin/python26 --distribute --no-site-packages scielo-env
+```
+activar el ambiente virtual para finalizar la instalación
+
+```
+#> source /var/www/scielo/scielo-env/bin/activate
+```
+
+el prompt quedará como:
+
+```
+(scielo-env)#>
+```
+
+
 ## Notas
