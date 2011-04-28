@@ -132,7 +132,8 @@ scielo_env="/var/www/scielo/scielo-env"
 doi_prefix="XX.XXXX"
 max_file_size=4000000
 ```
- * Editar los paths si necesario
- * indicar el prefijo DOI de su colección. Si no lo tienes dejar el parâmetro sin contenido bojando el ("XX.XXXX").
+
+* Editar los paths si necesario
+* indicar el prefijo DOI de su colección. Si no lo tienes dejar el parâmetro sin contenido bojando el ("XX.XXXX").
 
 ## Notas
