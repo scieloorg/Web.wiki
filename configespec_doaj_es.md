@@ -51,7 +51,7 @@ La instalación considera la utilización de la distribuición de Linux (CentOS)
 
 No existe un paquete nativo del Python 2.6 en el CentOS. Para instalalo es necesario utilizar un repositorio EPEL.
 
-Obs.: La instalación fue hecha y probada en el CentOS 5.5
+Obs.: La instalación fue hecha y probada en el CentOS 5.5.
 
 ```
 #> cd /usr/src
