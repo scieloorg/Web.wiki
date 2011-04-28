@@ -1,6 +1,6 @@
 # Configurando DOAJ
 
-[[português|configespec_doaj_pt]] | [[english|configespec_doaj_en]]
+[[português|configespec_doaj_t]] | [[english|configespec_doaj_n]]
 
 ## Objetivo
 
