@@ -1,4 +1,4 @@
-# Configurando DOAJ (To translate)
+# DOAJ Configuration (To translate)
 
 [[português|configespec_doaj_pt]] | [[español|configespec_doaj_es]]
 
