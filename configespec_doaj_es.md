@@ -2,7 +2,7 @@
 
 [[português|configespec_doaj_pt]] | [[english|configespec_doaj_en]]
 
-## Objetivo
+## Objetivoh
 
 El procesamiento de generación de XML's para envío de metadatos para el DOAJ tiene como objetivo generar archivos XML válidos por la DTD del DOAJ con el metadado de los artículos incluyedos en la base de datos. 
 
