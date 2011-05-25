@@ -28,6 +28,8 @@ Manual de instalación del aplicativo. [[ver|instalacao_es]]
 
 Configuraciones Especiales (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver|configespec_es]]
 
+Troubleshootings [[ver|troubleshootings_es]] 
+
 ===Actualización
 
 Manual de actualización del aplicativo. [[ver|actualizacion_es]]
