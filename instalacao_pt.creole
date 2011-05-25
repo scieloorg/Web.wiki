@@ -26,7 +26,7 @@ proc/
 serial/
 serial_modelo/ 
 }}}
-== 2.4 - Incluir os pacote do ISIS e WWWISIS no diretório da aplicação ==
+== 2.3 - Incluir os pacote do ISIS e WWWISIS no diretório da aplicação ==
 
 No diretório /var/www/scielo/proc/cisis
 
@@ -68,7 +68,7 @@ Copyright (c)BIREME/PAHO 2008. [!http://bvsmodelo.bvsalud.org/php/level.php?lang
 WXIS release date: Sep 24 2008
 }}}
 
-== 2.5 - Configuração inicial do arquivo /var/www/scielo/htdocs/scielo.def.php ==
+== 2.4 - Configuração inicial do arquivo /var/www/scielo/htdocs/scielo.def.php ==
 
 Copiar o arquivo scielo.def.php.template para scielo.def.php
 
@@ -117,7 +117,7 @@ PATH_OAI=/var/www/scielo/htdocs/oai/
 PATH_PROC=/var/www/scielo/proc/
 }}}
 
-== 2.6 - Configurar o arquivo /var/www/scielo/htdocs/iah/iah.def ==
+== 2.5 - Configurar o arquivo /var/www/scielo/htdocs/iah/iah.def ==
 
 Copiar o arquivo iah.def.template para iah.def.php
 
@@ -156,7 +156,7 @@ LOG_DATABASE=/var/www/scielo/bases/logdia/iahlog
 
 **O diretório configurado en LOG_DATABASE deverá ter permissões de escrita para o usuario apache, daemon ou nobody.**
 
-== 2.7 - Configurar o arquivo /var/www/scielo/htdocs/iah/article.def ==
+== 2.6 - Configurar o arquivo /var/www/scielo/htdocs/iah/article.def ==
 
 Copiar o arquivo article.def.template para article.def.php
 
@@ -192,7 +192,7 @@ VARIABLE APP_REVISTAS_PATH=/var/www/scielo/htdocs/revistas/
 
 **Ajustar os paths dos parâmetros acima para o path da aplicação SciELO configurado no APACHE**
 
-== 2.9 - Configurar o arquivo /var/www/scielo/htdocs/iah/title.def ==
+== 2.7 - Configurar o arquivo /var/www/scielo/htdocs/iah/title.def ==
 
 Copiar o arquivoarticle.def.template para article.def.php
 
