@@ -48,3 +48,6 @@ user scielo.code clave de accesos
 
 * Solicitar a equipe SciELO o "code" e a chave de acesso para a conta FTP.
 * Configurar um ***cron*** para executar o procedimento periodicamente. (Semanalmente)
+* O arquivo de log para consultas em casos de problemas esta em:
+ * /var/www/proc/log/envia2medlineFTP.log
+ * /var/www/proc/log/envia2medline.log
