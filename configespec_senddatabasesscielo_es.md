@@ -28,7 +28,7 @@ de
 
 ``` 
 open ftp.scielo.br
-user <user_id> <user_passwd>
+user user_id user_passwd
 ```
 
 para
