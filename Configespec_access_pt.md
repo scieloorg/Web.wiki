@@ -41,7 +41,3 @@ Os passos seguintes são executados a partir do diretório htdocs.
 ```
 
 * Ter em conta que o valor parametro app da url acima deve ser o mesmo que o parâmetro "APP_NAME configurado no arquivo scielo.def.php
-
-* O arquivo de log para consultas em casos de problemas esta em:
- * /var/www/proc/log/envia2medlineFTP.log
- * /var/www/proc/log/envia2medline.log
