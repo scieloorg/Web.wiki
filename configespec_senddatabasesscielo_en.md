@@ -49,3 +49,6 @@ user scielo.code clave de accesos
 
 * Ask for the SciELO Team for you "code" and ftp password.
 * Configure a ***cron*** to run this process periodicaly. (Weekly)
+* The log files in case of problems are in:
+ * /var/www/proc/log/envia2medlineFTP.log
+ * /var/www/proc/log/envia2medline.log
