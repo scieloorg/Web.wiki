@@ -33,11 +33,15 @@ Os passos seguintes são executados a partir do diretório htdocs.
 ```
 ## Notas
 
- * Solicitar a equipe SciELO o conteúdo que deverá ser incluído no parâmetro "APP_NAME".
- * Para ver se a configuração foi feita com sucesso, olhar o código fonte de qualquer página do site ScIELO e localizar a linha: 
+* Solicitar a equipe SciELO o conteúdo que deverá ser incluído no parâmetro "APP_NAME".
+* Para ver se a configuração foi feita com sucesso, olhar o código fonte de qualquer página do site ScIELO e localizar a linha: 
 
 ```
     <img src="http://scielo-log.bireme.br/scielolog/updateLog02.php?app=scielo&amp;page=sci_home&amp;lang=en&amp;norm=iso&amp;doctopic=&amp;doctype=&amp;tlng=" border="0" height="1" width="1">
 ```
 
- * Ter em conta que o valor parametro app da url acima deve ser o mesmo que o parâmetro "APP_NAME configurado no arquivo scielo.def.php
+* Ter em conta que o valor parametro app da url acima deve ser o mesmo que o parâmetro "APP_NAME configurado no arquivo scielo.def.php
+
+* O arquivo de log para consultas em casos de problemas esta em:
+ * /var/www/proc/log/envia2medlineFTP.log
+ * /var/www/proc/log/envia2medline.log
