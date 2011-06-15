@@ -48,4 +48,4 @@ user <scielo.code> <clave de accesos>
 
 * Solicitar al equipo SciELO el "code" y clave de acceso para la cuenta FTP.
 * Configura un ***cron*** para ejecutar el procedimiento periodicamente. (Semanualmente)
-* El archivo de log para consultas en casos de problemas esta en: var/www/proc/logs/
+* El archivo de log para consultas en casos de problemas esta en: /var/www/proc/log/
