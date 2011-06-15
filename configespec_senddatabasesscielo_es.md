@@ -28,14 +28,14 @@ de
 
 ``` 
 open ftp.scielo.br
-user user_id user_passwd
+user <user_id> <user_passwd>
 ```
 
 para
 
 ``` 
 open ftp.scielo.br
-user scielo.code clave de accesos
+user <scielo.code> <clave de accesos>
 ```
 
 ## Ejecutar
