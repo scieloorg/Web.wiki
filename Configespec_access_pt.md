@@ -22,13 +22,13 @@ Os passos seguintes são executados a partir do diretório htdocs.
     ACTIVATE_LOG=1
     ENABLE_STATISTICS_LINK=1
     ACCESSSTAT_LOG_DIRECTORY=/var/www/scielo/bases/accesstat
-    SERVER_LOG=scielo-log.bireme.br
+    SERVER_LOG=scielo-log.scielo.br
     SERVER_LOG_PROC=scielo-log.scielo.br/scielolog/
     SERVER_LOG_PROC_PATH=scielolog
     SCRIPT_LOG_NAME=scielolog/updateLog02.php
-    SCRIPT_LOG_RUN=scielo-log.bireme.br/scielolog/scielolog03B2.php
-    SCRIPT_TOP_TEN="http://scielo-log.bireme.br/scielolog/ofigraph20.php?app=scielo"
-    SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.bireme.br/scielolog/ofigraph21.php?app=scielo"
+    SCRIPT_LOG_RUN=scielo-log.scielo.br/scielolog/scielolog03B2.php
+    SCRIPT_TOP_TEN="http://scielo-log.scielo.br/scielolog/ofigraph20.php?app=scielo"
+    SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.scielo.br/scielolog/ofigraph21.php?app=scielo"
     ENABLE_ARTICLE_LANG_LINK=1
 ```
 ## Notas
