@@ -22,22 +22,25 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
     ACTIVATE_LOG=1
     ENABLE_STATISTICS_LINK=1
     ACCESSSTAT_LOG_DIRECTORY=/var/www/scielo/bases/accesstat
-    SERVER_LOG=scielo-log.bireme.br
+    SERVER_LOG=scielo-log.scielo.br
     SERVER_LOG_PROC=scielo-log.scielo.br/scielolog/
     SERVER_LOG_PROC_PATH=scielolog
     SCRIPT_LOG_NAME=scielolog/updateLog02.php
-    SCRIPT_LOG_RUN=scielo-log.bireme.br/scielolog/scielolog03B2.php
-    SCRIPT_TOP_TEN="http://scielo-log.bireme.br/scielolog/ofigraph20.php?app=scielo"
-    SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.bireme.br/scielolog/ofigraph21.php?app=scielo"
+    SCRIPT_LOG_RUN=scielo-log.scielo.br/scielolog/scielolog03B2.php
+    SCRIPT_TOP_TEN="http://scielo-log.scielo.br/scielolog/ofigraph20.php?app=scielo"
+    SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.scielo.br/scielolog/ofigraph21.php?app=scielo"
     ENABLE_ARTICLE_LANG_LINK=1
 ```
 ## Notas
 
- * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
- * Para ver si la configuración fue hecha con succeso mirar el codigo fuente de cualquier página del sitio SciELO. Localizar la linea: 
+* Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
+* Para ver si la configuración fue hecha con succeso mirar el codigo fuente de cualquier página del sitio SciELO. Localizar la linea: 
 
 ```
     <img src="http://scielo-log.bireme.br/scielolog/updateLog02.php?app=scielo&amp;page=sci_home&amp;lang=en&amp;norm=iso&amp;doctopic=&amp;doctype=&amp;tlng=" border="0" height="1" width="1">
 ```
 
- * Tener en cuenta que el parametro app sea el mismo de parametro "APP_NAME" configurado en el archivo scielo.def.php
+* Tener en cuenta que el parametro app sea el mismo de parametro "APP_NAME" configurado en el archivo scielo.def.php
+* El archivo de log para consultas en casos de problemas esta en:
+ * /var/www/proc/log/envia2medlineFTP.log
+ * /var/www/proc/log/envia2medline.log
