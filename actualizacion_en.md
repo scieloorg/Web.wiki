@@ -2,12 +2,12 @@
 [[español|actualizacion_es]] | [[português|actualizacion_pt]]
 ## Update Guide
 
-### Bajar el paquete de la última versión disponible en una carpeta temporária.
+### Download the last version available in a temporary directory
 
-**Lista de Paquetes** "Todos siguén la última versión del paquete padrón"
+**Collections List** "All collection packet is up to date with the final version"
 
 <table>
-    <tr><th>Paquete</th><th>Code</th></tr>
+    <tr><th>Collection Packet</th><th>Code</th></tr>
     <tr><th>SciELO Padrón</th><td>master</td></tr>
     <tr><th>SciELO Argentina</th><td>scielo_arg</td></tr>
     <tr><th>SciELO Chile</th><td>scielo_chl</td></tr>
@@ -20,20 +20,21 @@
     <tr><th>SciELO Africa do Sul</th><td>scielo_sza</td></tr>
 </table>
 
-**Cambiar en el comando abajo la palavra "master" por el code correspondiente a la colección SciELO**
+**Switch the "master" in the syntax bellow with the corresponding code of your collection.**
 
 ```
 #> cd /tmp
 #> wget https://github.com/scieloorg/Web/tarball/master --no-check-certificate
 ```
 
-### Descomprimir el archivo que se llamará como (scieloorg-Web-v5.14-12-gd37aad4.tar.gz), donde los datos pueden cambiarse de acuerdo con la versión actual del paquete SciELO y de acuerdo con el code elijido.
+### expand the downloaded file, the file will be named like (scieloorg-Web-v5.14-12-gd37aad4.tar.gz).
+The file name will be different for each version.
 
 ```
 #> tar xvfzp scieloorg-Web-v5.14-12-gd37aad4.tar.gz
 ```
 
-La estructura de carpetas creada es:
+The created file structure will be like:
 
 ```
 scieloorg-Web-XXXXXXXX-XXXXXXXX/
@@ -49,37 +50,38 @@ scieloorg-Web-XXXXXXXX-XXXXXXXX/
     serial_modelo/ 
 ```
 
-### Comprimir solamente las carpetas necesarias para la actualización
+### Compressing only the necessary folders for the update.
 
 ```
 #> tar cvfzp scielo_tmp.tgz htdocs/ cgi-bin/ proc/
 ```
 
-### Acceder la carpeta del sitio SciELO.
+### Accessing the SciELO Web folder.
 
 ```
 #> cd /var/www/scielo
 ```
 
-### Mover el archivo tgz generado para la carpeta del sitio SciELO.
+### Moving the tgz temporary file to the SciELO Web folder.
 
 ```
 #> mv /tmp/scielo_tmp.tgz .
 ```
 
-### Descomprimir el archivo
+### expanding the file.
 
 ```
 #> tar xvfzp scielo_tmp.tgz
 ```
 
-### bojar el archivo tgz
+### removing the tgz file
 
 ```
 #> rm scielo_tmp.tgz
 ```
 
-## Notas
+## Notes
+
 
 Mirar el archivo versionOverview.txt para sabe si es necesario hacer nuevas configuraciones para la versión instalada accediendo la dirección electronica del sitio SciELO: http://www.scielo.br/versionOverview.txt
 
