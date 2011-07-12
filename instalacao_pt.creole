@@ -7,6 +7,9 @@
 {{{
 #>mkdir -f /var/www/scielo
 }}}
+
+Caso o site esteja distribuído em mais de um servidor (sistema em balanceamento de carga) a estrutura precisa ser a mesma em todos os servidores.
+
 == 2.2 - Instalando através do GitHub ==
 
 # Acessar: http://www.github.com/scieloorg/Web
