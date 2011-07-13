@@ -3,7 +3,7 @@
 
 SciELO Web is the web application of [[SciELO Methodology|SciELOMethodology_en]].
 
-[[SciELO PC Programs|https://github.com/scieloorg/PC-Programs/wiki/home]] are programs for this methodology.
+[[SciELO PC Programs|https://github.com/scieloorg/PC-Programs/wiki/home]] are also part of this methodology.
 
 ==Install Guide
 
