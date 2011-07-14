@@ -1,4 +1,6 @@
-==About SciELO Methodology
+=About SciELO Methodology
+
+[[Home|Home]]
 
 The access to adequate and up-to-date scientific and technical information is essential for the economic and social development, specially to support decision making process in planning, formulation and implementation of public policies and to support professional development and practice. The results of scientific research are mainly communicated and validated through publication in scientific journals. This is valid for developed and developing countries. However, scientific journals from developing countries face several distribution and dissemination barriers, which limits the access and usage of locally generated scientific information.
 
