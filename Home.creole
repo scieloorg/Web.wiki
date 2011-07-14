@@ -1,7 +1,7 @@
 = SciELO Web (Español)
 [[english|home_en]] | [[português|home_pt]]
 
-Es la aplicación web de la [[Metodología SciELO|SciELOMethodology_es]].
+Es la aplicación web de la [[Metodología SciELO|SciELOmethodology-es]].
 
 [[SciELO PC Programs|https://github.com/scieloorg/PC-Programs/wiki/Home-es]] también es parte de esta metodología.
 
