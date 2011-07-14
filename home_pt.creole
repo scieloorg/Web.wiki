@@ -1,7 +1,7 @@
 =SciELO Web (Português)
 [[english|home_en]] | [[español|home]]
 
-SciELO Web é a aplicação web da [[Metodologia SciELO|SciELOMethodology_pt]].
+SciELO Web é a aplicação web da [[Metodologia SciELO|Scielomethodology-pt]].
 
 [[SciELO PC Programs|https://github.com/scieloorg/PC-Programs/wiki/Home-pt]] fazem parte desta metodologia.
 
