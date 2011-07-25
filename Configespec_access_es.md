@@ -31,6 +31,24 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
     SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.scielo.br/scielolog/ofigraph21.php?app=scielo"
     ENABLE_ARTICLE_LANG_LINK=1
 ```
+### Gráficas de accesos
+
+Para habilitar las gráficas de accesos en la página del artículo.
+
+* Editar el archivo de configuración de SciELO.
+
+```
+    #> vi applications/scielo-org/scielo.def.php
+```
+
+* Editar el archivo de configuración y cambiar el siguiente parametro.
+  * En el grupo "requests_server" cambiar el parametro "url"
+
+```
+[requests_server]
+url="http://scielo-log.scielo.br/"
+```
+
 ## Notas
 
  * Solicitar al equipo SciELO el contenido que deberá ser añadido en el parametro "APP_NAME".
