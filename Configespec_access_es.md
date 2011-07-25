@@ -33,7 +33,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 ```
 ### Gráficas de accesos (Página del Articulo)
 
-Para habilitar las gráficas de accesos en la página del artículo.
+#### Para habilitar las gráficas de accesos en la página del artículo.
 
 * Editar el archivo de configuración de SciELO.
 
@@ -47,6 +47,18 @@ Para habilitar las gráficas de accesos en la página del artículo.
 ```
 [requests_server]
 url="http://scielo-log.scielo.br/"
+```
+
+#### Habilitar enlace en la caja de servícios del artículos
+
+* Editar el archivo de configuración y cambiar el siguiente parametro.
+  * En el grupo "services" cambiar el parametro "show_requests"
+
+```
+[services]
+...
+show_requests=1
+...
 ```
 
 ## Notas
