@@ -31,7 +31,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
     SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.scielo.br/scielolog/ofigraph21.php?app=scielo"
     ENABLE_ARTICLE_LANG_LINK=1
 ```
-### Gráficas de accesos
+### Gráficas de accesos (Página del Articulo)
 
 Para habilitar las gráficas de accesos en la página del artículo.
 
