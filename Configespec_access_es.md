@@ -23,7 +23,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
     ENABLE_STATISTICS_LINK=1
     ACCESSSTAT_LOG_DIRECTORY=/var/www/scielo/bases/accesstat
     SERVER_LOG=scielo-log.scielo.br
-    SERVER_LOG_PROC=scielo-log.scielo.br/scielolog/
+    SERVER_LOG_PROC=scielo-log.scielo.br/
     SERVER_LOG_PROC_PATH=scielolog
     SCRIPT_LOG_NAME=scielolog/updateLog02.php
     SCRIPT_LOG_RUN=scielo-log.scielo.br/scielolog/scielolog03B2.php
