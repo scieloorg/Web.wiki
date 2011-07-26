@@ -23,7 +23,7 @@ Os passos seguintes são executados a partir do diretório htdocs.
     ENABLE_STATISTICS_LINK=1
     ACCESSSTAT_LOG_DIRECTORY=/var/www/scielo/bases/accesstat
     SERVER_LOG=scielo-log.scielo.br
-    SERVER_LOG_PROC=scielo-log.scielo.br/scielolog/
+    SERVER_LOG_PROC=scielo-log.scielo.br/
     SERVER_LOG_PROC_PATH=scielolog
     SCRIPT_LOG_NAME=scielolog/updateLog02.php
     SCRIPT_LOG_RUN=scielo-log.scielo.br/scielolog/scielolog03B2.php
@@ -31,6 +31,37 @@ Os passos seguintes são executados a partir do diretório htdocs.
     SCRIPT_ARTICLES_PER_MONTH="http://scielo-log.scielo.br/scielolog/ofigraph21.php?app=scielo"
     ENABLE_ARTICLE_LANG_LINK=1
 ```
+
+### Gráficos de acessos (Página do artigo)
+
+#### Para habilitar os gráficos de acessos na página do artigo.
+
+* Editar o arquivo de configuração do SciELO.
+
+```
+    #> vi applications/scielo-org/scielo.def.php
+```
+
+* Editar o arquivo de configuração e ajustar o seguinte parâmetro.
+  * No grupo "requests_server" trocar o parâmetro "url"
+
+```
+[requests_server]
+url="http://scielo-log.scielo.br/"
+```
+
+#### Habilitar link na caixa de serviços do artigo
+
+* Editar o arquivo de configuração e ajustar o seguinte parâmetro.
+  * No grupo "services" ajustar o parâmetro "show_requests"
+
+```
+[services]
+...
+show_requests=1
+...
+```
+
 ## Notas
 
 * Solicitar a equipe SciELO o conteúdo que deverá ser incluído no parâmetro "APP_NAME".
