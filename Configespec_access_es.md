@@ -7,7 +7,7 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 * Editar el archivo de configuración de SciELO.
 
 ```
-    #> vi scielo.def.php
+    #> vi htdocs/scielo.def.php
 ```
 
 * Editar el archivo de configuración y cambiar los siguintes parametros.
@@ -38,11 +38,10 @@ Los pasos seguintes son ejecutados a partir del directório htdocs.
 * Editar el archivo de configuración de SciELO.
 
 ```
-    #> vi applications/scielo-org/scielo.def.php
+    #> vi htdocs/applications/scielo-org/scielo.def.php
 ```
 
-* Editar el archivo de configuración y cambiar el siguiente parametro.
-  * En el grupo "requests_server" cambiar el parametro "url"
+* En el grupo "requests_server" cambiar el parametro "url"
 
 ```
 [requests_server]
@@ -52,7 +51,12 @@ url="http://scielo-log.scielo.br/"
 #### Habilitar enlace en la caja de servícios del artículos
 
 * Editar el archivo de configuración y cambiar el siguiente parametro.
-  * En el grupo "services" cambiar el parametro "show_requests"
+
+```
+    #> vi htdocs/scielo.def.php
+```
+
+* En el grupo "services" cambiar el parametro "show_requests"
 
 ```
 [services]
