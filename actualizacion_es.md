@@ -18,6 +18,7 @@
     <tr><th>SciELO Mexico</th><td>scielo_mex</td></tr>
     <tr><th>SciELO Brasil</th><td>scielo_scl</td></tr>
     <tr><th>SciELO Africa do Sul</th><td>scielo_sza</td></tr>
+    <tr><th>SciELO Uruguai</th><td>scielo_ury</td></tr>
 </table>
 
 **Cambiar en el comando abajo la palavra "master" por el code correspondiente a la colección SciELO**
