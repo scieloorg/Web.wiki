@@ -21,3 +21,13 @@ Configurações Especiais (XML Google, DOAJ, Crossref DOI, SCIMAGO, etc). [[ver|
 ===Atualização
 
 Manual de atualização do site SciELO. [[ver|actualizacion_pt]]
+
+===Mailing List
+
+This is the list where the design and implementation of CouchDB is discussed. This includes current and future features, release schedules, and simply developer discussion of various related topics. All CouchDB committers should be subscribed to this list. Others are welcomed to subscribe and participate if they are interested following development.
+
+http://groups.google.com/group/scielo-dev
+
+To send an e-mail to this list: scielo-dev@googlegroups.com
+
+The archives for this list can also be browsed online.
