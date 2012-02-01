@@ -28,6 +28,6 @@ This is the list where the SciELO IT Team can use to discuss about doubts, probl
 
 http://groups.google.com/group/scielo-dev
 
-To send an e-mail to this list: scielo-dev@googlegroups.com
+To send an e-mail to this list: '''scielo-dev@googlegroups.com'''
 
 The archives for this list can also be browsed online.
