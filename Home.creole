@@ -22,3 +22,9 @@ Troubleshootings [[ver|troubleshootings_es]]
 ===Actualización
 
 Manual de actualización del aplicativo. [[ver|actualizacion_es]]
+
+===Grupos SciELO
+
+Para dudas y sugerencias sobre productos SciELO en el tema de tecnologia:
+
+scielo-dev@googlegroups.com
