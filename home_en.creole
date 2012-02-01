@@ -24,6 +24,8 @@ Update Guide from SciELO Web Site. [[read|actualizacion_en]]
 
 ===Mailing List
 
+====SciELO-Dev
+
 This is the list where the SciELO IT Team can use to discuss about doubts, problems and sugesntions of enhancements for the SciELO products. This includes current and future features, release schedules, and simply developer discussion of various related topics. All SciELO IT Managers should be subscribed to this list.
 
 http://groups.google.com/group/scielo-dev
