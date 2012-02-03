@@ -26,20 +26,20 @@ Manual de atualização do site SciELO. [[ver|actualizacion_pt]]
 
 ====SciELO-Dev
 
-This is the list where the SciELO IT Team can use to discuss about questions and issues, problems and suggestions of enhancements for the SciELO products. This includes current and future features, release schedules, and simply developer discussion of various related topics. All SciELO IT Managers should be subscribed to this list.
+Essa é a lista de discussão da equipe de Tecnologia do SciELO. Nessa lista você poderá fazer perguntas, discutir sobre ocorrências, problemas, sugestões e melhorias para os produtos SciELO. Todos profissionais de TI do projeto SciELO devem se inscrever nessa lista.
 
 http://groups.google.com/group/scielo-dev
 
-**How to subscribe:**
+**Como se inscrever:**
 
-To subscribe, send an e-mail to this list: **scielo-dev+subscribe@googlegroups.com**
+Para inscrever envie um email sem conteúdo para: **scielo-dev+subscribe@googlegroups.com**
 
-**How to unsubscribe:**
+**Como cancelar a incrição:**
 
-To unsubscribe, send an e-mail to this list: **scielo-dev+unsubscribe@googlegroups.com**
+Para cancelar a inscrição envie um email sem conteúdo para: **scielo-dev+unsubscribe@googlegroups.com**
 
-**How to send a e-mail do SciELO Dev:**
+**Como enviar emails para a lista:**
 
-To send an e-mail to this list: **scielo-dev@googlegroups.com**
+Para enviar emails utilizar o seguinte email: **scielo-dev@googlegroups.com**
 
-The archives for this list can also be browsed online.
+O conteúdo dessa lista pode ser consultado na web, e fortemente recomendada a pesquisa no conteúdo da lista antes de enviar emails com dúvidas pois tais dúvidas já podem ter sido esclarecidas.
