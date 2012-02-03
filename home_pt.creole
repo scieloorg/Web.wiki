@@ -34,11 +34,11 @@ http://groups.google.com/group/scielo-dev
 
 To subscribe, send an e-mail to this list: **scielo-dev+subscribe@googlegroups.com**
 
-**How to unsubscribe**
+**How to unsubscribe:**
 
 To unsubscribe, send an e-mail to this list: **scielo-dev+unsubscribe@googlegroups.com**
 
-**How to send a e-mail do SciELO Dev**
+**How to send a e-mail do SciELO Dev:**
 
 To send an e-mail to this list: **scielo-dev@googlegroups.com**
 
