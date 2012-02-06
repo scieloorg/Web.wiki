@@ -5,7 +5,7 @@ Es la aplicación web de la [[Metodología SciELO|SciELOmethodology-es]].
 
 También relacionados a [[Metodología SciELO|SciELOmethodology-es]]:
 * [[SciELO PC Programs|https://github.com/scieloorg/PC-Programs/wiki/Home-es]] 
-* [[Web para Windows|https://github.com/scieloorg/Web-Windows]]
+* [[Web para Windows|https://github.com/scieloorg/Web-Windows/wiki/Home-es]]
 
 ==Guias de instalación
 
