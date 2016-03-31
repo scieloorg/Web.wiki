@@ -5,7 +5,7 @@
 =2 - Preparação de ambiente e instalação =
 ==2.1 - Criar a estrutura de diretórios da aplicação SciELO ==
 {{{
-#>mkdir -f /var/www/scielo
+#>mkdir -p /var/www/scielo
 }}}
 
 Caso o site esteja distribuído em mais de um servidor (sistema em balanceamento de carga) a estrutura precisa ser a mesma em todos os servidores.
