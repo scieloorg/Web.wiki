@@ -37,7 +37,7 @@ No diretório /var/www/scielo/proc criar o diretório cisis
 #>mkdir /var/www/scielo/proc/cisis
 }}}
 
-Baixar o pacote do CISIS do site de  [[produtos|http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1]] da BIREME. A versão recomendada é a versão LINDG4.
+Baixar o pacote do CISIS do site de  [[produtos|http://wiki.bireme.org]] da BIREME. A versão recomendada é a versão LINDG4.
 
 Para verificar a versão copiada do site de produtos da BIREME, executar: 
 
@@ -55,7 +55,7 @@ Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
 
 No diretório /var/www/scielo/cgi-bin
 
-Baixar o pacote WWWISIS do site de [[produtos|http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 ]] da BIREME. A versão recomendada e a versão LINDG4.
+Baixar o pacote WWWISIS do site de [[produtos|http://wiki.bireme.org ]] da BIREME. A versão recomendada e a versão LINDG4.
 
 Para verificar a versão do WWWISIS e também comprovar se o //Apache// foi configurado corretamente para executar scripts cgi, acessar a url:
 
