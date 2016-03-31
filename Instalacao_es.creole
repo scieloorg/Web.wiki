@@ -5,7 +5,7 @@
 = 2 - Preparación del ambiente y instalación =
 == 2.1 - Crear la estructura de carpetas de la aplicación SciELO ==
 {{{
-#>mkdir -f /var/www/scielo
+#>mkdir -p /var/www/scielo
 }}}
 == 2.2 - Instalando a través del GitHub ==
 
