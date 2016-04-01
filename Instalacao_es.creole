@@ -37,7 +37,7 @@ Mover el contenído de la carpeta temporária para el derectório de la aplicaci
 == 2.3 - Añadir los paquetes de ISIS y WWWISIS en el directório de la aplicación ==
 En la carpeta /var/www/scielo/proc/cisis
 
-Bajar el paquete CISIS del sitio de [[productos|http://bvsmodelo.bvsalud.org/php/level.php?lang=es&component=28&item=1]] de BIREME. La versión recomendada es del LINDG4.
+Bajar el paquete CISIS del sitio de [[productos|http://wiki.bireme.org/]] de BIREME. La versión recomendada es del LINDG4.
 
 Para comprobar la versión de mx.exe: 
 
@@ -53,7 +53,7 @@ Copyright (c)BIREME/PAHO 2006. [!http://www.bireme.br/products/cisis]
 
 En la carpeta /var/www/scielo/cgi-bin
 
-Bajar el paquete WWWISIS del sitio de [[productos|http://bvsmodelo.bvsalud.org/php/level.php?lang=pt&component=28&item=2 ]] de BIREME. La versión recomendada es del LINDG4.
+Bajar el paquete WWWISIS del sitio de [[productos|http://wiki.bireme.org/ ]] de BIREME. La versión recomendada es del LINDG4.
 
 Para comprobar la versión de wxis.exe y también comprobar si el //Apache// se configuró correctamente para ejecutar scripts CGI, acceder la URL:
 
