@@ -12,7 +12,7 @@ Caso o site esteja distribuído em mais de um servidor (sistema em balanceamento
 
 == 2.2 - Instalando através do GitHub ==
 
-# Acessar %newwin% http://www.github.com/scieloorg/Web %% 
+# Acessar: http://www.github.com/scieloorg/Web
 # Clicar no botão //Download// ** "A última versão será baixada" **
 # Descompactar o arquivo em um diretório temporário e posteriormente mover o conteúdo descompactado para o diretório da aplicação /var/www/scielo
 
